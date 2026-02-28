@@ -1,0 +1,71 @@
+{
+  "id": "instagram-reels-guideline",
+  "name": "Instagram Reels Guideline",
+  "description": "Master Instagram Reels with proven strategies for growth and engagement",
+  "category": "platform-guide",
+  "platform": ["instagram"],
+  "tags": ["instagram", "reels", "short-form", "video"],
+  "featured": true,
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Why Reels Matter",
+      "type": "text",
+      "content": "Instagram Reels are the fastest-growing content format on Instagram, receiving priority in the algorithm. Reels can reach non-followers and significantly grow your account when done right.",
+      "order": 0
+    },
+    {
+      "id": "specs",
+      "title": "Reels Specifications",
+      "type": "list",
+      "content": "Aspect Ratio: 9:16 (vertical full screen)\nResolution: 1080x1920 pixels\nDuration: 15, 30, 60, or 90 seconds\nFile Size: Up to 4GB\nFormat: MP4 or MOV\nCover Image: 1080x1920 pixels",
+      "order": 1
+    },
+    {
+      "id": "hook-strategies",
+      "title": "Hook Strategies",
+      "type": "text",
+      "content": "First 1-2 seconds determine if viewers keep watching. Strong hooks include: Bold text overlay with a question or claim, Fast-paced visual action, Before and after tease, Watch til the end promise, Relatable scenario setup, Unexpected visual or statement. Test different hooks to see what resonates with your audience.",
+      "order": 2
+    },
+    {
+      "id": "best-practices",
+      "title": "Best Practices",
+      "type": "checklist",
+      "content": "Use trending audio within 48 hours\nAdd captions for accessibility (80% watch without sound)\nInclude text overlays for key points\nPost when your audience is most active (check Insights)\nUse 3-5 relevant hashtags in caption\nCreate a custom cover image for grid aesthetics\nEnd with a clear call-to-action\nEngage with comments in first 2 hours\nKeep pacing fast - quick cuts every 2-3 seconds\nFilm vertically in high quality",
+      "order": 3
+    },
+    {
+      "id": "caption-formula",
+      "title": "Caption Formula",
+      "type": "example",
+      "content": "Hook (create curiosity) + Value statement + Call-to-action. Example: POV: You just discovered the best editing hack 🤯 This literally changed how I create content. Drop a 💾 if you want a tutorial!",
+      "order": 4
+    },
+    {
+      "id": "hashtags",
+      "title": "Hashtag Strategy",
+      "type": "text",
+      "content": "Use 3-5 hashtags strategically: 1 large hashtag (500K+ posts) for discovery, 2-3 medium hashtags (50K-500K) for your niche, 1 small hashtag (under 50K) for targeted community. Mix branded and trending hashtags. Place in caption, not as first comment.",
+      "order": 5
+    },
+    {
+      "id": "dos-donts",
+      "title": "Do's and Don'ts",
+      "type": "dos-donts",
+      "content": "DO: Post Reels 3-5 times per week minimum\nDO: Share Reels to Stories for extra reach\nDO: Respond to comments quickly\nDO: Use original audio when relevant\nDO: Add value in every Reel\nDON'T: Repost TikToks with watermarks\nDON'T: Use low-quality or blurry videos\nDON'T: Ignore trending audio opportunities\nDON'T: Make Reels too promotional or salesy\nDON'T: Forget to add a cover image",
+      "order": 6
+    },
+    {
+      "id": "engagement",
+      "title": "Maximizing Engagement",
+      "type": "list",
+      "content": "Ask questions in your caption to encourage comments\nCreate save-worthy content (tutorials, tips, lists)\nUse hooks that make people watch multiple times\nReply to all comments with thoughtful responses\nCollaborate with creators in your niche\nCreate series content to build anticipation\nTease upcoming Reels in Stories\nAnalyze top-performing Reels and recreate that style",
+      "order": 7
+    }
+  ],
+  "metadata": {
+    "version": "1.0",
+    "lastUpdated": "2026-01-27"
+  }
+}

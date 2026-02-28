@@ -1,0 +1,32 @@
+{
+  "id": "checklist-linkedin-post",
+  "name": "LinkedIn Post Checklist",
+  "description": "Professional content checklist for LinkedIn engagement",
+  "platform": "linkedin",
+  "contentType": "text",
+  "tags": ["linkedin", "professional", "b2b"],
+  "isBuiltIn": true,
+  "categories": [
+    {"id": "cat-prep", "name": "Planning", "type": "pre-post", "order": 1},
+    {"id": "cat-content", "name": "Content Quality", "type": "quality", "order": 2},
+    {"id": "cat-engage", "name": "Engagement", "type": "engagement", "order": 3},
+    {"id": "cat-post", "name": "After Posting", "type": "post-publishing", "order": 4}
+  ],
+  "items": [
+    {"id": "1", "categoryId": "cat-prep", "text": "Topic is relevant to target audience", "order": 1, "required": true},
+    {"id": "2", "categoryId": "cat-prep", "text": "Hook planned for first 2 lines", "description": "First 2 lines visible before 'See more'", "order": 2, "required": true},
+    {"id": "3", "categoryId": "cat-content", "text": "Professional tone maintained", "order": 3, "required": true},
+    {"id": "4", "categoryId": "cat-content", "text": "Personal story or insight shared", "description": "LinkedIn favors authentic, personal content", "order": 4, "required": false},
+    {"id": "5", "categoryId": "cat-content", "text": "Actionable value provided", "description": "Give readers something they can use", "order": 5, "required": true},
+    {"id": "6", "categoryId": "cat-content", "text": "Short paragraphs (1-2 lines each)", "description": "Improves readability on mobile", "order": 6, "required": false},
+    {"id": "7", "categoryId": "cat-content", "text": "Line breaks used for spacing", "order": 7, "required": false},
+    {"id": "8", "categoryId": "cat-content", "text": "Image/media is professional quality (if used)", "order": 8, "required": false},
+    {"id": "9", "categoryId": "cat-engage", "text": "Question asked at the end", "description": "Encourages comments and discussion", "order": 9, "required": false},
+    {"id": "10", "categoryId": "cat-engage", "text": "3-5 relevant hashtags included", "order": 10, "required": false},
+    {"id": "11", "categoryId": "cat-engage", "text": "Relevant people/companies tagged", "description": "Only tag when genuinely relevant", "order": 11, "required": false},
+    {"id": "12", "categoryId": "cat-engage", "text": "Posted on weekday (Tuesday-Thursday preferred)", "order": 12, "required": false},
+    {"id": "13", "categoryId": "cat-post", "text": "Engaged with comments within first 2 hours", "description": "Critical for algorithm boost", "order": 13, "required": false},
+    {"id": "14", "categoryId": "cat-post", "text": "Shared in relevant LinkedIn groups (if applicable)", "order": 14, "required": false},
+    {"id": "15", "categoryId": "cat-post", "text": "Performance tracked after 24 hours", "order": 15, "required": false}
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "linkedin-content-guideline",
+  "name": "LinkedIn Content Guideline",
+  "description": "Professional content strategies for LinkedIn growth and engagement",
+  "category": "platform-guide",
+  "platform": ["linkedin"],
+  "tags": ["linkedin", "professional", "networking", "b2b"],
+  "featured": true,
+  "sections": [
+    {
+      "id": "intro",
+      "title": "LinkedIn Content Strategy",
+      "type": "text",
+      "content": "LinkedIn is a professional networking platform where thought leadership, value-driven content, and authentic connections drive success. Focus on educating, inspiring, and building relationships with your network.",
+      "order": 0
+    },
+    {
+      "id": "content-types",
+      "title": "High-Performing Content Types",
+      "type": "list",
+      "content": "Personal stories and lessons learned\nIndustry insights and analysis\nHow-to posts and tutorials\nCareer advice and tips\nCase studies and results\nControversial takes (professional)\nCarousel posts with actionable tips\nVideo content (1-3 minutes)\nPolls and questions\nCelebrating wins and milestones",
+      "order": 1
+    },
+    {
+      "id": "post-structure",
+      "title": "Post Structure Formula",
+      "type": "text",
+      "content": "Hook (first 1-2 lines visible before See more) + Story or context + Value or lesson + Call-to-action or question. Keep paragraphs short (1-2 lines) for readability. Use line breaks generously.",
+      "order": 2
+    },
+    {
+      "id": "hook-examples",
+      "title": "Hook Examples",
+      "type": "example",
+      "content": "I made a mistake that cost us 50K. Here's what I learned...\n\n3 years ago, I was broke. Today, I run a 7-figure business. Here's what changed...\n\nEveryone talks about success. Let me share my biggest failure...\n\nI spent 10 years learning this the hard way. Here it is in 3 minutes...",
+      "order": 3
+    },
+    {
+      "id": "best-practices",
+      "title": "LinkedIn Best Practices",
+      "type": "checklist",
+      "content": "Post 3-5 times per week consistently\nEngage with others' content before posting yours\nRespond to all comments within first 2 hours\nUse 3-5 relevant hashtags maximum\nTag people and companies when relevant\nAsk questions to encourage comments\nShare original insights, not just reposts\nUse native video for higher engagement\nKeep carousel posts to 10 slides or fewer\nWrite like you talk - conversational but professional",
+      "order": 4
+    },
+    {
+      "id": "timing",
+      "title": "Best Posting Times",
+      "type": "text",
+      "content": "Weekdays perform best on LinkedIn: Tuesday-Thursday: 8-10 AM, 12 PM, 5-6 PM. Avoid weekends unless your audience is active then. Post when your target audience is browsing (commute times, lunch, end of workday). Check your LinkedIn Analytics for your specific audience patterns.",
+      "order": 5
+    },
+    {
+      "id": "hashtags",
+      "title": "Hashtag Strategy",
+      "type": "text",
+      "content": "Use 3-5 hashtags: 1 broad industry hashtag, 2 niche specific hashtags, 1 branded hashtag (optional). Place hashtags at the end of your post. Follow hashtags in your niche to see what's trending. Create a consistent branded hashtag for your content series.",
+      "order": 6
+    },
+    {
+      "id": "dos-donts",
+      "title": "Do's and Don'ts",
+      "type": "dos-donts",
+      "content": "DO: Share personal experiences and lessons\nDO: Provide actionable value in every post\nDO: Engage authentically with your network\nDO: Use carousels for educational content\nDO: Write conversationally but professionally\nDO: Celebrate others' wins and share their content\nDON'T: Be overly promotional or salesy\nDON'T: Share generic motivational quotes\nDON'T: Post and ghost (always engage in comments)\nDON'T: Copy-paste content from other platforms\nDON'T: Use excessive emojis or informal language\nDON'T: Share controversial non-professional opinions",
+      "order": 7
+    },
+    {
+      "id": "engagement",
+      "title": "Boosting Engagement",
+      "type": "list",
+      "content": "Spend 15 minutes engaging before you post\nRespond to every comment with substance\nAsk open-ended questions in your posts\nTag relevant people who add credibility\nShare behind-the-scenes of your work\nCreate controversial but thoughtful takes\nUse storytelling to make points memorable\nEnd posts with What do you think? or similar\nCreate polls to gather opinions\nRepurpose your best content monthly",
+      "order": 8
+    },
+    {
+      "id": "content-calendar",
+      "title": "Weekly Content Mix",
+      "type": "example",
+      "content": "Monday: Industry insight or news commentary\nWednesday: Personal story or lesson learned\nFriday: Tips, tutorial, or how-to carousel\nBonus: Share others content 2-3x per week\nBonus: Comment on 10+ posts daily for visibility",
+      "order": 9
+    }
+  ],
+  "metadata": {
+    "version": "1.0",
+    "lastUpdated": "2026-01-27"
+  }
+}

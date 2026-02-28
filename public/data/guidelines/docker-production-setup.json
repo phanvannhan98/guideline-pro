@@ -1,0 +1,116 @@
+{
+  "id": "docker-production-setup",
+  "title": "Setup Docker Production Server",
+  "description": "Cấu hình server Docker production với best practices về security, monitoring và auto-scaling",
+  "category": "ops",
+  "estimated_time": "30 phút",
+  "tags": ["docker", "production", "devops", "security", "monitoring"],
+  "steps": [
+    {
+      "id": "step_1",
+      "title": "Cài Docker Engine",
+      "goal": "Docker Engine phiên bản mới nhất",
+      "content": "Cài đặt Docker CE từ repository chính thức thay vì bản Ubuntu default để có phiên bản mới nhất.",
+      "code": "curl -fsSL https://get.docker.com -o get-docker.sh && sh get-docker.sh",
+      "common_mistake": "Sử dụng bản docker.io từ Ubuntu repo đã lỗi thời",
+      "duration_frames": 150,
+      "order": 0
+    },
+    {
+      "id": "step_2",
+      "title": "Cấu hình Docker daemon",
+      "goal": "Docker daemon được tối ưu cho production",
+      "content": "Tạo file daemon.json với các cấu hình tối ưu: log rotation, storage driver, và live-restore.",
+      "code": "cat > /etc/docker/daemon.json << 'EOF'\n{\n  \"log-driver\": \"json-file\",\n  \"log-opts\": {\n    \"max-size\": \"10m\",\n    \"max-file\": \"3\"\n  },\n  \"storage-driver\": \"overlay2\",\n  \"live-restore\": true\n}\nEOF",
+      "common_mistake": "Không giới hạn log size dẫn đến đầy disk",
+      "duration_frames": 120,
+      "order": 1
+    },
+    {
+      "id": "step_3",
+      "title": "Restart Docker",
+      "goal": "Docker đang chạy với config mới",
+      "content": "Restart Docker daemon để áp dụng cấu hình mới.",
+      "code": "systemctl restart docker && systemctl status docker",
+      "common_mistake": "Quên restart sau khi thay đổi daemon.json",
+      "duration_frames": 90,
+      "order": 2
+    },
+    {
+      "id": "step_4",
+      "title": "Cài Docker Compose",
+      "goal": "Docker Compose V2 hoạt động",
+      "content": "Cài đặt Docker Compose plugin để quản lý multi-container applications.",
+      "code": "apt install docker-compose-plugin -y && docker compose version",
+      "common_mistake": "Cài phiên bản standalone cũ thay vì plugin mới",
+      "duration_frames": 90,
+      "order": 3
+    },
+    {
+      "id": "step_5",
+      "title": "Tạo Docker network",
+      "goal": "Có network riêng cho ứng dụng",
+      "content": "Tạo bridge network riêng để các container có thể communicate với nhau một cách isolated.",
+      "code": "docker network create --driver bridge app-network",
+      "common_mistake": "Sử dụng default bridge network không có DNS resolution",
+      "duration_frames": 60,
+      "order": 4
+    },
+    {
+      "id": "step_6",
+      "title": "Setup container user",
+      "goal": "Container chạy với non-root user",
+      "content": "Tạo user riêng để chạy containers, tăng cường security.",
+      "code": "useradd -m -s /bin/bash dockeruser && usermod -aG docker dockeruser",
+      "common_mistake": "Chạy tất cả containers với root user",
+      "duration_frames": 90,
+      "order": 5
+    },
+    {
+      "id": "step_7",
+      "title": "Cấu hình resource limits",
+      "goal": "Có giới hạn tài nguyên cho containers",
+      "content": "Thiết lập memory và CPU limits mặc định trong Docker Compose file.",
+      "code": "cat > /opt/docker/docker-compose.yml << 'EOF'\nversion: '3.8'\nservices:\n  app:\n    image: your-app:latest\n    deploy:\n      resources:\n        limits:\n          cpus: '0.5'\n          memory: 512M\n        reservations:\n          memory: 256M\n    networks:\n      - app-network\nnetworks:\n  app-network:\n    external: true\nEOF",
+      "common_mistake": "Không set limits dẫn đến một container chiếm hết tài nguyên",
+      "duration_frames": 150,
+      "order": 6
+    },
+    {
+      "id": "step_8",
+      "title": "Setup health checks",
+      "goal": "Containers có health check tự động",
+      "content": "Thêm health check để Docker tự động restart container khi unhealthy.",
+      "code": null,
+      "common_mistake": "Không có health check nên container bị stuck mà không tự restart",
+      "duration_frames": 90,
+      "order": 7
+    },
+    {
+      "id": "step_9",
+      "title": "Cài Portainer",
+      "goal": "Có GUI để quản lý Docker",
+      "content": "Cài Portainer CE để có giao diện web quản lý containers, images, volumes.",
+      "code": "docker volume create portainer_data && docker run -d -p 9443:9443 --name portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ce:latest",
+      "common_mistake": "Expose Portainer ra public internet không có authentication",
+      "duration_frames": 120,
+      "order": 8
+    },
+    {
+      "id": "step_10",
+      "title": "Setup log monitoring",
+      "goal": "Logs được thu thập và có thể search",
+      "content": "Cấu hình logging driver để gửi logs đến centralized system hoặc sử dụng docker logs.",
+      "code": "docker logs -f --tail 100 container_name",
+      "common_mistake": "Không có log aggregation nên khó debug khi có nhiều containers",
+      "duration_frames": 90,
+      "order": 9
+    }
+  ],
+  "metadata": {
+    "isFavorite": false,
+    "viewCount": 0,
+    "hasVideo": true,
+    "videoUrl": null
+  }
+}

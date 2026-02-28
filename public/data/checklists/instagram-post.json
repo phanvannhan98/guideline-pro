@@ -1,0 +1,35 @@
+{
+  "id": "checklist-instagram-post",
+  "name": "Instagram Post Checklist",
+  "description": "Complete checklist for Instagram feed posts (image/carousel)",
+  "platform": "instagram",
+  "contentType": ["image", "carousel"],
+  "tags": ["instagram", "post", "feed"],
+  "isBuiltIn": true,
+  "categories": [
+    {"id": "cat-visual", "name": "Visual Quality", "type": "quality", "order": 1},
+    {"id": "cat-caption", "name": "Caption & Copy", "type": "quality", "order": 2},
+    {"id": "cat-seo", "name": "Discoverability", "type": "seo", "order": 3},
+    {"id": "cat-access", "name": "Accessibility", "type": "accessibility", "order": 4},
+    {"id": "cat-post", "name": "Post-Publishing", "type": "post-publishing", "order": 5}
+  ],
+  "items": [
+    {"id": "1", "categoryId": "cat-visual", "text": "High-resolution image (1080x1080 or 1080x1350)", "order": 1, "required": true},
+    {"id": "2", "categoryId": "cat-visual", "text": "Consistent with brand aesthetic/grid", "order": 2, "required": false},
+    {"id": "3", "categoryId": "cat-visual", "text": "Good lighting and clear subject", "order": 3, "required": true},
+    {"id": "4", "categoryId": "cat-visual", "text": "Carousel: 3-10 slides with cohesive flow", "description": "For carousel posts only", "order": 4, "required": false},
+    {"id": "5", "categoryId": "cat-visual", "text": "No blurry or pixelated images", "order": 5, "required": true},
+    {"id": "6", "categoryId": "cat-caption", "text": "Engaging hook in first line", "order": 6, "required": true},
+    {"id": "7", "categoryId": "cat-caption", "text": "Value provided (education, entertainment, inspiration)", "order": 7, "required": true},
+    {"id": "8", "categoryId": "cat-caption", "text": "Call-to-action included", "description": "Save, share, comment, DM, link in bio", "order": 8, "required": false},
+    {"id": "9", "categoryId": "cat-caption", "text": "Brand voice maintained", "order": 9, "required": false},
+    {"id": "10", "categoryId": "cat-seo", "text": "3-5 relevant hashtags", "description": "Mix of broad and niche hashtags", "order": 10, "required": false},
+    {"id": "11", "categoryId": "cat-seo", "text": "Location tagged (if relevant)", "order": 11, "required": false},
+    {"id": "12", "categoryId": "cat-seo", "text": "Relevant accounts tagged", "description": "Only when genuinely relevant", "order": 12, "required": false},
+    {"id": "13", "categoryId": "cat-access", "text": "Alt text added to image", "description": "Helps visually impaired users and SEO", "order": 13, "required": false},
+    {"id": "14", "categoryId": "cat-access", "text": "Text overlays are readable", "description": "High contrast, clear fonts", "order": 14, "required": false},
+    {"id": "15", "categoryId": "cat-post", "text": "Shared to Stories for extra reach", "order": 15, "required": false},
+    {"id": "16", "categoryId": "cat-post", "text": "Responded to comments within 2 hours", "order": 16, "required": false},
+    {"id": "17", "categoryId": "cat-post", "text": "Checked Insights after 24 hours", "order": 17, "required": false}
+  ]
+}

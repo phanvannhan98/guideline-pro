@@ -1,0 +1,33 @@
+{
+  "id": "checklist-accessibility",
+  "name": "Content Accessibility Checklist",
+  "description": "Ensure your content is accessible to everyone, including people with disabilities",
+  "platform": ["tiktok", "instagram", "youtube", "linkedin", "twitter", "facebook"],
+  "contentType": ["text", "video", "image"],
+  "tags": ["accessibility", "inclusive", "a11y"],
+  "isBuiltIn": true,
+  "categories": [
+    {"id": "cat-visual", "name": "Visual Accessibility", "type": "accessibility", "order": 1},
+    {"id": "cat-audio", "name": "Audio Accessibility", "type": "accessibility", "order": 2},
+    {"id": "cat-text", "name": "Text & Copy", "type": "accessibility", "order": 3},
+    {"id": "cat-tech", "name": "Technical", "type": "technical", "order": 4}
+  ],
+  "items": [
+    {"id": "1", "categoryId": "cat-visual", "text": "High color contrast (text vs background)", "description": "Minimum 4.5:1 ratio for normal text", "order": 1, "required": true},
+    {"id": "2", "categoryId": "cat-visual", "text": "Alt text added to all images", "description": "Describe what's in the image clearly", "order": 2, "required": true},
+    {"id": "3", "categoryId": "cat-visual", "text": "Color is not the only visual cue", "description": "Don't rely solely on color to convey info", "order": 3, "required": false},
+    {"id": "4", "categoryId": "cat-visual", "text": "Flashing/strobing effects avoided", "description": "Can trigger seizures - max 3 flashes/second", "order": 4, "required": true},
+    {"id": "5", "categoryId": "cat-visual", "text": "Visual content has text alternative", "description": "Infographics, charts have text descriptions", "order": 5, "required": false},
+    {"id": "6", "categoryId": "cat-audio", "text": "Captions/subtitles on all videos", "description": "For deaf and hard-of-hearing users", "order": 6, "required": true},
+    {"id": "7", "categoryId": "cat-audio", "text": "Captions are accurate and synced", "order": 7, "required": true},
+    {"id": "8", "categoryId": "cat-audio", "text": "Audio description available (for complex videos)", "description": "Describes visual elements for blind users", "order": 8, "required": false},
+    {"id": "9", "categoryId": "cat-audio", "text": "Background music doesn't overpower speech", "order": 9, "required": false},
+    {"id": "10", "categoryId": "cat-text", "text": "Clear, simple language used", "description": "Avoid jargon when possible", "order": 10, "required": false},
+    {"id": "11", "categoryId": "cat-text", "text": "Font size is readable (14pt minimum)", "order": 11, "required": true},
+    {"id": "12", "categoryId": "cat-text", "text": "Hashtags use CamelCase", "description": "#LikeThis not #likethis for screen readers", "order": 12, "required": false},
+    {"id": "13", "categoryId": "cat-text", "text": "Emojis used sparingly", "description": "Screen readers read emoji descriptions", "order": 13, "required": false},
+    {"id": "14", "categoryId": "cat-text", "text": "Links have descriptive text", "description": "Avoid 'click here' - use descriptive link text", "order": 14, "required": false},
+    {"id": "15", "categoryId": "cat-tech", "text": "Content works with keyboard navigation", "description": "For users who can't use a mouse", "order": 15, "required": false},
+    {"id": "16", "categoryId": "cat-tech", "text": "Proper heading hierarchy (if applicable)", "description": "H1 > H2 > H3, don't skip levels", "order": 16, "required": false}
+  ]
+}

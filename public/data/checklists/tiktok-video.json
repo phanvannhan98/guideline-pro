@@ -1,0 +1,165 @@
+{
+  "id": "checklist-tiktok-video",
+  "name": "TikTok Video Checklist",
+  "description": "Complete checklist for creating and posting engaging TikTok videos",
+  "platform": "tiktok",
+  "contentType": "video",
+  "tags": ["tiktok", "video", "short-form"],
+  "isBuiltIn": true,
+  "categories": [
+    {
+      "id": "cat-prep",
+      "name": "Pre-Production",
+      "type": "pre-post",
+      "order": 1
+    },
+    {
+      "id": "cat-content",
+      "name": "Content Quality",
+      "type": "quality",
+      "order": 2
+    },
+    {
+      "id": "cat-optimize",
+      "name": "Optimization",
+      "type": "seo",
+      "order": 3
+    },
+    {
+      "id": "cat-post",
+      "name": "Post-Publishing",
+      "type": "post-publishing",
+      "order": 4
+    }
+  ],
+  "items": [
+    {
+      "id": "item-1",
+      "categoryId": "cat-prep",
+      "text": "Trending sound identified and saved",
+      "description": "Check the Discover page and save trending audio to use within 24-48 hours",
+      "order": 1,
+      "required": false
+    },
+    {
+      "id": "item-2",
+      "categoryId": "cat-prep",
+      "text": "Hook planned for first 3 seconds",
+      "description": "Plan a strong visual or text hook to grab attention immediately",
+      "order": 2,
+      "required": true
+    },
+    {
+      "id": "item-3",
+      "categoryId": "cat-prep",
+      "text": "Video concept aligns with brand voice",
+      "description": "Ensure the video idea matches your brand personality and guidelines",
+      "order": 3,
+      "required": false
+    },
+    {
+      "id": "item-4",
+      "categoryId": "cat-content",
+      "text": "Video filmed in vertical format (9:16)",
+      "description": "Always film vertically for optimal TikTok viewing experience",
+      "order": 4,
+      "required": true
+    },
+    {
+      "id": "item-5",
+      "categoryId": "cat-content",
+      "text": "Video length is 21-34 seconds (optimal)",
+      "description": "This length performs best for watch time completion",
+      "order": 5,
+      "required": false
+    },
+    {
+      "id": "item-6",
+      "categoryId": "cat-content",
+      "text": "Text overlays added for key points",
+      "description": "80% of users watch without sound - use text overlays",
+      "order": 6,
+      "required": true
+    },
+    {
+      "id": "item-7",
+      "categoryId": "cat-content",
+      "text": "Lighting is clear and well-lit",
+      "description": "Good lighting improves video quality significantly",
+      "order": 7,
+      "required": false
+    },
+    {
+      "id": "item-8",
+      "categoryId": "cat-content",
+      "text": "Pacing is quick with cuts every 2-3 seconds",
+      "description": "Fast pacing keeps viewers engaged",
+      "order": 8,
+      "required": false
+    },
+    {
+      "id": "item-9",
+      "categoryId": "cat-optimize",
+      "text": "Caption written with hook and CTA",
+      "description": "Start with a hook, add context, end with call-to-action",
+      "order": 9,
+      "required": true
+    },
+    {
+      "id": "item-10",
+      "categoryId": "cat-optimize",
+      "text": "3-5 relevant hashtags added",
+      "description": "Mix of 1 broad, 2-3 niche, and 1 branded hashtag",
+      "order": 10,
+      "required": true
+    },
+    {
+      "id": "item-11",
+      "categoryId": "cat-optimize",
+      "text": "Posted at optimal time for your audience",
+      "description": "Check your analytics for when your audience is most active",
+      "order": 11,
+      "required": false
+    },
+    {
+      "id": "item-12",
+      "categoryId": "cat-optimize",
+      "text": "Cover frame selected (first frame is engaging)",
+      "description": "Ensure the thumbnail/first frame is visually appealing",
+      "order": 12,
+      "required": false
+    },
+    {
+      "id": "item-13",
+      "categoryId": "cat-optimize",
+      "text": "No watermarks from other platforms",
+      "description": "TikTok algorithm penalizes videos with watermarks",
+      "order": 13,
+      "required": true
+    },
+    {
+      "id": "item-14",
+      "categoryId": "cat-post",
+      "text": "Responded to comments within first 2 hours",
+      "description": "Early engagement boosts the algorithm",
+      "order": 14,
+      "required": false
+    },
+    {
+      "id": "item-15",
+      "categoryId": "cat-post",
+      "text": "Shared to other platforms (if applicable)",
+      "description": "Cross-post to Instagram Reels, YouTube Shorts if relevant",
+      "order": 15,
+      "required": false
+    },
+    {
+      "id": "item-16",
+      "categoryId": "cat-post",
+      "text": "Performance tracked in analytics after 24 hours",
+      "description": "Check views, watch time, shares, and engagement rate",
+      "order": 16,
+      "required": false
+    }
+  ]
+}

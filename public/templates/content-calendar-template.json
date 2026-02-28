@@ -1,0 +1,87 @@
+{
+  "id": "content-calendar-template",
+  "name": "Monthly Content Calendar Template",
+  "description": "Plan, organize, and schedule your content for consistent posting and strategic growth.",
+  "category": "content-calendar",
+  "platform": [],
+  "isPremium": false,
+  "popularity": 267,
+  "tags": ["planning", "calendar", "organization", "strategy"],
+  "variables": [
+    {
+      "key": "brand_name",
+      "label": "Brand Name",
+      "defaultValue": "Your Brand"
+    },
+    {
+      "key": "month",
+      "label": "Month",
+      "defaultValue": "January"
+    }
+  ],
+  "content": {
+    "sections": [
+      {
+        "id": "overview",
+        "type": "text",
+        "title": "Content Calendar Overview",
+        "content": "This calendar helps {{brand_name}} plan content for {{month}} with strategic themes, posting schedules, and content mix to maintain consistency and drive growth.",
+        "order": 0
+      },
+      {
+        "id": "content-themes",
+        "type": "list",
+        "title": "Weekly Themes",
+        "content": "**Week 1:** [Theme - e.g., Getting Started Week]\n- Focus: Educational basics, beginner tips\n- Content types: Tutorials, 101 guides\n\n**Week 2:** [Theme - e.g., Deep Dive Week]\n- Focus: Advanced strategies, case studies\n- Content types: Long-form, detailed tutorials\n\n**Week 3:** [Theme - e.g., Community Week]\n- Focus: Engagement, UGC, Q&A\n- Content types: Community features, polls, questions\n\n**Week 4:** [Theme - e.g., Results & Review Week]\n- Focus: Outcomes, testimonials, recap\n- Content types: Before/afters, success stories",
+        "order": 1
+      },
+      {
+        "id": "posting-schedule",
+        "type": "text",
+        "title": "Posting Schedule",
+        "content": "**Monday:**\n- 🎯 Platform: [e.g., Instagram Reel]\n- 📝 Topic: [Week's theme kickoff]\n- 📊 Goal: Engagement\n\n**Wednesday:**\n- 🎯 Platform: [e.g., TikTok + LinkedIn]\n- 📝 Topic: [Educational content]\n- 📊 Goal: Shares & Saves\n\n**Friday:**\n- 🎯 Platform: [e.g., YouTube Short + Stories]\n- 📝 Topic: [Entertaining/Relatable]\n- 📊 Goal: Reach & Follows\n\n**Weekend:**\n- 🎯 Platform: [e.g., Instagram Carousel]\n- 📝 Topic: [Value-packed list/tips]\n- 📊 Goal: Saves",
+        "order": 2
+      },
+      {
+        "id": "content-mix",
+        "type": "text",
+        "title": "Content Mix (Monthly)",
+        "content": "**60% Educational:**\n- How-to tutorials\n- Tips and tricks\n- Myth-busters\n- Explainers\n\n**20% Entertaining:**\n- Behind-the-scenes\n- Relatable moments\n- Trending audio/challenges\n- Day in the life\n\n**15% Inspirational:**\n- Success stories\n- Motivational content\n- Community wins\n- Progress updates\n\n**5% Promotional:**\n- Product/service mentions\n- Announcements\n- CTAs to resources",
+        "order": 3
+      },
+      {
+        "id": "content-bank",
+        "type": "list",
+        "title": "Content Ideas Bank",
+        "content": "Keep a running list of content ideas:\n\n**Educational:**\n- [Idea 1]\n- [Idea 2]\n- [Idea 3]\n\n**Trending:**\n- [Trending sound/topic 1]\n- [Trending sound/topic 2]\n\n**Evergreen:**\n- [Timeless idea 1]\n- [Timeless idea 2]\n\n**Seasonal:**\n- [Holiday/event tie-in 1]\n- [Seasonal topic 1]",
+        "order": 4
+      },
+      {
+        "id": "batching-workflow",
+        "type": "checklist",
+        "title": "Content Batching Workflow",
+        "content": "**Planning Phase (1st of month):**\n- [ ] Review last month's analytics\n- [ ] Identify top-performing content\n- [ ] Set goals for new month\n- [ ] Brainstorm content ideas (aim for 30+)\n- [ ] Map content to calendar\n\n**Creation Phase (Once weekly):**\n- [ ] Film 5-7 videos in one session\n- [ ] Edit and add captions\n- [ ] Write copy for all posts\n- [ ] Prepare hashtags\n- [ ] Save to drafts\n\n**Scheduling Phase:**\n- [ ] Schedule posts for the week\n- [ ] Set reminders for engagement\n- [ ] Prep Stories/behind-the-scenes\n- [ ] Queue backup content",
+        "order": 5
+      },
+      {
+        "id": "metrics-tracking",
+        "type": "text",
+        "title": "Metrics to Track",
+        "content": "**Weekly Check:**\n- Follower growth rate\n- Engagement rate (likes, comments, shares, saves)\n- Reach (new accounts reached)\n- Best-performing content type\n\n**Monthly Review:**\n- Total followers gained/lost\n- Average engagement rate\n- Top 3 posts (and why they worked)\n- Bottom 3 posts (what to avoid)\n- Time investment vs. results\n- New insights/patterns",
+        "order": 6
+      },
+      {
+        "id": "notes-section",
+        "type": "text",
+        "title": "Monthly Notes & Insights",
+        "content": "**What worked well:**\n- [Note 1]\n- [Note 2]\n- [Note 3]\n\n**What didn't work:**\n- [Note 1]\n- [Note 2]\n\n**Lessons learned:**\n- [Insight 1]\n- [Insight 2]\n\n**Next month adjustments:**\n- [Change 1]\n- [Change 2]",
+        "order": 7
+      }
+    ]
+  },
+  "metadata": {
+    "author": "Content Creator Hub",
+    "version": "1.0",
+    "lastUpdated": "2026-01-27"
+  }
+}

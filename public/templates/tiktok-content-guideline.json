@@ -1,0 +1,51 @@
+{
+  "id": "tiktok-content-guideline",
+  "name": "TikTok Content Guideline",
+  "description": "Complete guideline for creating engaging TikTok content with best practices, hooks, and trends",
+  "category": "platform-guide",
+  "platform": ["tiktok"],
+  "tags": ["tiktok", "short-form", "video", "trending"],
+  "featured": true,
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "type": "text",
+      "content": "TikTok is a short-form video platform where creativity, authenticity, and trends drive engagement. This guideline will help you create content that resonates with your audience and maximizes reach on the For You Page (FYP).",
+      "order": 0
+    },
+    {
+      "id": "video-specs",
+      "title": "Video Specifications",
+      "type": "list",
+      "content": "Aspect Ratio: 9:16 (vertical)\nResolution: 1080x1920 pixels minimum\nVideo Length: 15-60 seconds (optimal: 21-34 seconds)\nFile Size: Maximum 287.6 MB\nFormat: MP4 or MOV\nFrame Rate: 30 FPS or higher",
+      "order": 1
+    },
+    {
+      "id": "hooks",
+      "title": "Hook Strategies (First 3 Seconds)",
+      "type": "text",
+      "content": "The first 3 seconds are critical for retention. Use these proven hooks: Text overlay with a bold statement or question, Immediate visual action or transformation, Wait for it or pattern interrupt, Direct address to camera, Trending sound with unexpected visual, Numbers-based hooks. Your hook should create curiosity or promise value within 3 seconds.",
+      "order": 2
+    },
+    {
+      "id": "content-pillars",
+      "title": "Content Pillars",
+      "type": "list",
+      "content": "Educational: Teach something valuable in under 60 seconds\nEntertainment: Make them laugh or surprise them\nTrending: Participate in current trends\nBehind-the-Scenes: Show authentic moments\nStorytelling: Share personal experiences\nTutorials: Step-by-step how-to content",
+      "order": 3
+    },
+    {
+      "id": "dos-donts",
+      "title": "Do's and Don'ts",
+      "type": "dos-donts",
+      "content": "DO: Post consistently 1-3 times per day\nDO: Use trending sounds in the first 24-48 hours\nDO: Add 3-5 relevant hashtags\nDO: Engage with comments within the first hour\nDON'T: Use watermarked content from other platforms\nDON'T: Ignore trending sounds\nDON'T: Post horizontally-shot videos\nDON'T: Use clickbait that doesn't deliver",
+      "order": 4
+    }
+  ],
+  "metadata": {
+    "version": "1.0",
+    "lastUpdated": "2026-01-27",
+    "author": "Content Creator Hub"
+  }
+}

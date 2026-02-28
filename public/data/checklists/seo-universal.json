@@ -1,0 +1,33 @@
+{
+  "id": "checklist-seo-universal",
+  "name": "Universal SEO Checklist",
+  "description": "Essential SEO checklist for any content platform",
+  "platform": ["tiktok", "instagram", "youtube", "linkedin", "twitter", "facebook"],
+  "contentType": ["text", "video", "image"],
+  "tags": ["seo", "optimization", "discoverability"],
+  "isBuiltIn": true,
+  "categories": [
+    {"id": "cat-keyword", "name": "Keyword Research", "type": "seo", "order": 1},
+    {"id": "cat-content", "name": "Content Optimization", "type": "quality", "order": 2},
+    {"id": "cat-meta", "name": "Metadata", "type": "seo", "order": 3},
+    {"id": "cat-tech", "name": "Technical", "type": "technical", "order": 4}
+  ],
+  "items": [
+    {"id": "1", "categoryId": "cat-keyword", "text": "Target keyword identified", "description": "One primary keyword per piece of content", "order": 1, "required": true},
+    {"id": "2", "categoryId": "cat-keyword", "text": "Keyword research completed", "description": "Check search volume and competition", "order": 2, "required": false},
+    {"id": "3", "categoryId": "cat-keyword", "text": "Related keywords noted", "description": "LSI keywords and semantic variations", "order": 3, "required": false},
+    {"id": "4", "categoryId": "cat-content", "text": "Keyword in title/headline", "order": 4, "required": true},
+    {"id": "5", "categoryId": "cat-content", "text": "Keyword in first paragraph/hook", "order": 5, "required": true},
+    {"id": "6", "categoryId": "cat-content", "text": "Keyword density is natural (1-2%)", "description": "Avoid keyword stuffing", "order": 6, "required": false},
+    {"id": "7", "categoryId": "cat-content", "text": "Content is valuable and comprehensive", "order": 7, "required": true},
+    {"id": "8", "categoryId": "cat-content", "text": "Internal links added (if applicable)", "description": "Link to your other relevant content", "order": 8, "required": false},
+    {"id": "9", "categoryId": "cat-content", "text": "External authoritative links included", "description": "Links to credible sources when relevant", "order": 9, "required": false},
+    {"id": "10", "categoryId": "cat-meta", "text": "Meta description written (if applicable)", "description": "For web content: 150-160 characters", "order": 10, "required": false},
+    {"id": "11", "categoryId": "cat-meta", "text": "Alt text on all images", "description": "Include keyword when natural", "order": 11, "required": false},
+    {"id": "12", "categoryId": "cat-meta", "text": "Hashtags include target keyword", "description": "For social platforms", "order": 12, "required": false},
+    {"id": "13", "categoryId": "cat-meta", "text": "Caption/description is keyword-rich", "order": 13, "required": true},
+    {"id": "14", "categoryId": "cat-tech", "text": "Mobile-friendly formatting", "order": 14, "required": true},
+    {"id": "15", "categoryId": "cat-tech", "text": "Fast loading time (images optimized)", "order": 15, "required": false},
+    {"id": "16", "categoryId": "cat-tech", "text": "Readable font sizes and spacing", "order": 16, "required": false}
+  ]
+}

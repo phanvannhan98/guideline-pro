@@ -1,0 +1,85 @@
+{
+  "id": "hashtag-strategy",
+  "name": "Hashtag Strategy Guide",
+  "description": "Master hashtag strategy to increase reach and discoverability",
+  "category": "strategy",
+  "platform": ["instagram", "tiktok", "twitter", "linkedin"],
+  "tags": ["hashtags", "seo", "discovery", "reach"],
+  "featured": false,
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Why Hashtags Matter",
+      "type": "text",
+      "content": "Hashtags categorize your content and help new audiences discover you. When used strategically, they expand your reach beyond your current followers. Different platforms have different hashtag best practices - tailor your strategy accordingly.",
+      "order": 0
+    },
+    {
+      "id": "research",
+      "title": "Hashtag Research Process",
+      "type": "checklist",
+      "content": "Search hashtags in your niche on each platform\nCheck the number of posts for each hashtag\nAnalyze top posts using those hashtags\nNote hashtags competitors are using\nIdentify a mix of broad, niche, and branded hashtags\nTest hashtag combinations and track performance\nCreate hashtag sets for different content types\nUpdate your hashtag sets monthly based on performance",
+      "order": 1
+    },
+    {
+      "id": "sizing",
+      "title": "Hashtag Size Strategy",
+      "type": "text",
+      "content": "Use a mix of hashtag sizes for best results:\n\nLarge (500K-1M+ posts): 1 hashtag - High competition but broad reach\nMedium (50K-500K posts): 2-3 hashtags - Sweet spot for discovery\nSmall (5K-50K posts): 1-2 hashtags - Niche community, higher engagement\nBranded (your unique hashtag): 1 hashtag - Build your community\n\nThis mix gives you both reach and targeted visibility.",
+      "order": 2
+    },
+    {
+      "id": "platform-specific",
+      "title": "Platform-Specific Guidelines",
+      "type": "text",
+      "content": "Instagram: 3-5 hashtags in caption (used to be 30, algorithm changed)\nTikTok: 3-5 relevant hashtags (avoid #fyp #foryou)\nTwitter: 1-2 hashtags maximum (keeps tweets clean)\nLinkedIn: 3-5 professional hashtags\nYouTube: Use in description, also add tags in backend\n\nAlways place hashtags in the caption, not as a first comment.",
+      "order": 3
+    },
+    {
+      "id": "dos-donts",
+      "title": "Hashtag Do's and Don'ts",
+      "type": "dos-donts",
+      "content": "DO: Research before using hashtags\nDO: Use hashtags relevant to your content\nDO: Create a branded hashtag for your community\nDO: Monitor hashtag performance in analytics\nDO: Mix hashtag sizes (large, medium, small)\nDO: Update hashtag sets based on trends\nDON'T: Use banned or spammy hashtags\nDON'T: Use irrelevant hashtags for reach\nDON'T: Use the exact same hashtags every post\nDON'T: Use #followforfollow or #like4like type hashtags\nDON'T: Overload with hashtags (quality over quantity)",
+      "order": 4
+    },
+    {
+      "id": "sets",
+      "title": "Creating Hashtag Sets",
+      "type": "text",
+      "content": "Create 5-7 different hashtag sets for variety:\n\nSet 1: Educational content\nSet 2: Behind-the-scenes\nSet 3: Promotional content\nSet 4: Trending/timely content\nSet 5: Niche-specific deep dive\n\nRotate sets to avoid being flagged as spam. Save sets in your notes app for easy access when posting.",
+      "order": 5
+    },
+    {
+      "id": "branded",
+      "title": "Building Your Branded Hashtag",
+      "type": "text",
+      "content": "Create a unique branded hashtag to build community: Keep it short and memorable, Make it unique (search to ensure it's not taken), Use it consistently on all content, Encourage followers to use it, Feature user content with your hashtag, Track it to see community engagement. Example: #YourBrandName or #YourBrandCreates",
+      "order": 6
+    },
+    {
+      "id": "tracking",
+      "title": "Tracking Hashtag Performance",
+      "type": "checklist",
+      "content": "Check hashtag impressions in platform analytics\nNote which hashtags drive most profile visits\nTrack which combinations get best reach\nMonitor trending hashtags in your niche weekly\nA/B test different hashtag sets\nRemove underperforming hashtags\nDocument your best-performing sets\nRefresh strategy every 30-60 days",
+      "order": 7
+    },
+    {
+      "id": "advanced",
+      "title": "Advanced Hashtag Tips",
+      "type": "list",
+      "content": "Follow hashtags in your niche to see trending content\nEngage with content in your chosen hashtags\nJoin hashtag challenges relevant to your niche\nCreate event or campaign-specific hashtags\nUse location hashtags when relevant for local reach\nCapitalize words in hashtags for readability (#ContentCreator not #contentcreator)\nAvoid special characters in hashtags\nKeep hashtags clean and professional",
+      "order": 8
+    },
+    {
+      "id": "template",
+      "title": "Your Hashtag Sets Template",
+      "type": "example",
+      "content": "Educational Set:\n#[YourNiche]Tips #[Industry]Education #Learn[Topic] #[Skill]Tutorial #[YourBrand]\n\nBehind-the-Scenes Set:\n#BehindTheScenes #[YourNiche]Life #Creator[Topic] #[Industry]BTS #[YourBrand]\n\nPromo Set:\n#[ProductCategory] #[YourNiche]Community #[Service]Provider #[Industry]Pro #[YourBrand]",
+      "order": 9
+    }
+  ],
+  "metadata": {
+    "version": "1.0",
+    "lastUpdated": "2026-01-27"
+  }
+}

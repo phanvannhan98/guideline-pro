@@ -1,0 +1,82 @@
+{
+  "id": "instagram-reels-guide",
+  "name": "Instagram Reels Strategy Guide",
+  "description": "Master Instagram Reels with proven strategies for maximum reach, engagement, and growth.",
+  "category": "platform-guide",
+  "platform": ["instagram"],
+  "isPremium": false,
+  "popularity": 198,
+  "tags": ["instagram", "reels", "short-form", "growth"],
+  "variables": [
+    {
+      "key": "brand_name",
+      "label": "Brand Name",
+      "defaultValue": "Your Brand"
+    }
+  ],
+  "content": {
+    "sections": [
+      {
+        "id": "intro",
+        "type": "text",
+        "title": "Why Reels Matter",
+        "content": "Instagram Reels offer 22% more engagement than regular posts and are pushed heavily by the algorithm. This guide will help {{brand_name}} leverage Reels for maximum impact.",
+        "order": 0
+      },
+      {
+        "id": "specs",
+        "type": "text",
+        "title": "Reels Specifications",
+        "content": "**Aspect Ratio:** 9:16 (1080x1920 px)\n**Duration:** 15-90 seconds (optimal: 30 seconds)\n**Format:** MP4 or MOV\n**Music:** 30-second clips max\n**Captions:** Up to 2,200 characters\n**Hashtags:** 3-5 strategic hashtags",
+        "order": 1
+      },
+      {
+        "id": "content-types",
+        "type": "list",
+        "title": "High-Performing Reel Types",
+        "content": "- **Tutorials/How-Tos:** Step-by-step guides (average 30% higher saves)\n- **Before & After:** Transformations, progress, results\n- **Behind-the-Scenes:** Show your process, daily routine\n- **Trending Audio:** Jump on trending sounds early\n- **Educational:** Quick tips, myth-busters, explanations\n- **Relatable:** Content that makes people say \"that's so me\"\n- **List/Carousel:** \"5 ways to...\", \"Top 3 tips...\"",
+        "order": 2
+      },
+      {
+        "id": "hook-strategies",
+        "type": "dos-donts",
+        "title": "Hook Strategies",
+        "content": "**STRONG HOOKS:**\n- \"I wish I knew this sooner...\"\n- \"Stop doing X, start doing Y\"\n- \"The secret to X that nobody talks about\"\n- Show the result first, then the process\n- Use bold text overlays\n\n**WEAK HOOKS:**\n- Generic intros (\"Hey guys...\")\n- Slow build-up\n- Unclear value proposition\n- No visual interest in first 1 second",
+        "order": 3
+      },
+      {
+        "id": "caption-formula",
+        "type": "text",
+        "title": "Caption Formula",
+        "content": "**Line 1:** Hook that continues the video (creates loop)\n**Line 2-3:** Value/context/story\n**Line 4:** Call-to-action (Save, Share, Follow)\n**Hashtags:** 3-5 mix of broad + niche\n\n**Example:**\n\"This changed my content game 🎯\n\nI used to spend hours editing until I discovered these 3 tools. Now I create better Reels in half the time.\n\nSave this for later! What's your go-to editing tip? 👇\n\n#ContentCreator #ReelsTips #InstagramGrowth\"",
+        "order": 4
+      },
+      {
+        "id": "algorithm-tips",
+        "type": "checklist",
+        "title": "Algorithm Optimization Checklist",
+        "content": "- [ ] Use trending audio (check Instagram's trending page)\n- [ ] Add captions/text overlays for watch time\n- [ ] Hook viewers in first 1-2 seconds\n- [ ] Keep viewers watching til the end (loop content)\n- [ ] Post when your audience is most active\n- [ ] Engage with comments in first 60 minutes\n- [ ] Use relevant hashtags (not spam)\n- [ ] Share to Stories for extra reach\n- [ ] Collaborate with others (tag them)\n- [ ] Analyze insights weekly and iterate",
+        "order": 5
+      },
+      {
+        "id": "posting-schedule",
+        "type": "text",
+        "title": "Posting Schedule",
+        "content": "**Frequency:** 4-7 Reels per week minimum\n**Best Times:** Check your Instagram Insights\n- Generally strong: 6-9 AM, 12-1 PM, 7-9 PM\n**Consistency:** More important than perfection\n**Batching:** Create 5-10 Reels in one session for efficiency",
+        "order": 6
+      },
+      {
+        "id": "common-mistakes",
+        "type": "dos-donts",
+        "title": "Common Mistakes to Avoid",
+        "content": "**DON'T:**\n- Repost TikToks with watermarks (kills reach)\n- Use copyrighted music outside Instagram\n- Post blurry or low-res content\n- Use 30+ hashtags (looks spammy)\n- Ignore your audience's comments\n- Always promote products\n\n**DO:**\n- Create native content in Instagram\n- Use high-quality footage (good lighting)\n- Mix value + entertainment\n- Respond to DMs and comments\n- Save trending audio to favorites\n- Test different formats weekly",
+        "order": 7
+      }
+    ]
+  },
+  "metadata": {
+    "author": "Content Creator Hub",
+    "version": "1.0",
+    "lastUpdated": "2026-01-27"
+  }
+}

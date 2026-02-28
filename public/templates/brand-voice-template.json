@@ -1,0 +1,78 @@
+{
+  "id": "brand-voice-template",
+  "name": "Brand Voice Template",
+  "description": "Define and maintain a consistent brand voice across all your content",
+  "category": "brand-voice",
+  "platform": ["tiktok", "instagram", "youtube", "linkedin", "twitter", "facebook"],
+  "tags": ["brand-voice", "branding", "tone", "messaging"],
+  "featured": true,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "What is Brand Voice?",
+      "type": "text",
+      "content": "Your brand voice is the distinct personality that comes through in all your communications. It's how you express your brand's values, connect with your audience, and differentiate yourself from competitors. A consistent voice builds trust and recognition.",
+      "order": 0
+    },
+    {
+      "id": "voice-attributes",
+      "title": "Define Your Voice Attributes",
+      "type": "text",
+      "content": "Choose 3-5 attributes that define your brand voice. Consider these spectrums: Formal vs Casual, Serious vs Playful, Respectful vs Irreverent, Enthusiastic vs Matter-of-fact, Funny vs Serious. Example: Professional yet approachable, Knowledgeable but not condescending, Encouraging and positive.",
+      "order": 1
+    },
+    {
+      "id": "tone-variations",
+      "title": "Tone Variations by Context",
+      "type": "text",
+      "content": "While voice stays consistent, tone adapts to context. Educational content: Informative and helpful. Promotional content: Enthusiastic but authentic. Customer service: Empathetic and solution-focused. Celebratory content: Warm and genuine. Crisis communication: Clear and reassuring. Define how your voice adapts in different situations.",
+      "order": 2
+    },
+    {
+      "id": "vocabulary",
+      "title": "Vocabulary Guidelines",
+      "type": "dos-donts",
+      "content": "DO: Use industry-specific terms your audience understands\nDO: Use simple, clear language\nDO: Use active voice over passive\nDO: Use contractions for conversational tone (if appropriate)\nDO: Use inclusive language\nDON'T: Use jargon unless your audience knows it\nDON'T: Use slang that might age poorly\nDON'T: Use overly complex words to sound smart\nDON'T: Use industry buzzwords excessively\nDON'T: Use language that excludes or alienates",
+      "order": 3
+    },
+    {
+      "id": "grammar-style",
+      "title": "Grammar and Style Rules",
+      "type": "checklist",
+      "content": "Decide on Oxford comma usage (yes or no, be consistent)\nChoose number style (write out numbers or use digits)\nDefine acronym usage (spell out first mention or not)\nSet emoji usage policy (which contexts, how many)\nDefine capitalization style for headlines\nChoose sentence length preference (short and punchy vs longer)\nDecide on hashtag capitalization (camelCase or lowercase)\nSet punctuation rules (exclamation points, ellipses usage)",
+      "order": 4
+    },
+    {
+      "id": "examples",
+      "title": "Voice in Action - Examples",
+      "type": "example",
+      "content": "Announcing a new product:\n❌ Weak: We have a new thing. Check it out.\n✅ Strong: [Your brand voice version - professional and exciting]\n\nResponding to a complaint:\n❌ Weak: Sorry about that. We'll fix it.\n✅ Strong: [Your brand voice version - empathetic and solution-focused]\n\nSharing a tip:\n❌ Weak: Here's a tip.\n✅ Strong: [Your brand voice version - helpful and engaging]",
+      "order": 5
+    },
+    {
+      "id": "testing",
+      "title": "Brand Voice Checklist",
+      "type": "checklist",
+      "content": "Does this sound like our brand?\nWould our audience connect with this tone?\nAre we using our preferred vocabulary?\nDoes this match our voice attributes?\nIs this appropriate for the context?\nWould a competitor write this the same way? (Should be NO)\nDoes this align with our brand values?\nIs the tone consistent with our other content?",
+      "order": 6
+    },
+    {
+      "id": "platform-adaptations",
+      "title": "Platform-Specific Adaptations",
+      "type": "text",
+      "content": "Your core voice stays the same, but adapt presentation for each platform. LinkedIn: More professional, industry-focused. Instagram: Visual storytelling, conversational captions. TikTok: Casual, trend-aware, entertaining. Twitter: Concise, timely, conversational. YouTube: Longer-form, educational or entertaining. Facebook: Community-focused, warm. Adapt format and length while maintaining your core voice.",
+      "order": 7
+    },
+    {
+      "id": "consistency",
+      "title": "Maintaining Consistency",
+      "type": "list",
+      "content": "Create a brand voice guide document\nShare examples of on-brand and off-brand content\nTrain all content creators on your voice\nReview content before publishing for voice alignment\nCreate templates for common content types\nRegularly audit published content for consistency\nUpdate voice guide as your brand evolves\nCollect feedback from audience on how you come across",
+      "order": 8
+    }
+  ],
+  "metadata": {
+    "version": "1.0",
+    "lastUpdated": "2026-01-27"
+  }
+}

@@ -1,0 +1,120 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// Guideline - Main entity
+model Guideline {
+  id              String   @id @default(uuid())
+  title           String
+  description     String   @db.Text
+  category        String
+  estimatedTime   String   @map("estimated_time")
+  tags            String[]
+  metadata        Json     @default("{}")
+  createdAt       DateTime @default(now()) @map("created_at")
+  updatedAt       DateTime @updatedAt @map("updated_at")
+
+  steps           GuidelineStep[]
+  progress        GuidelineProgress[]
+
+  @@map("guidelines")
+}
+
+// GuidelineStep - Individual steps in a guideline
+model GuidelineStep {
+  id              String   @id @default(uuid())
+  guidelineId     String   @map("guideline_id")
+  title           String
+  goal            String   @db.Text
+  content         String   @db.Text
+  code            String?  @db.Text
+  codeLanguage    String?  @map("code_language")
+  commonMistake   String?  @map("common_mistake") @db.Text
+  durationFrames  Int      @default(120) @map("duration_frames")
+  order           Int
+  media           Json?
+  attachments     Json?
+
+  guideline       Guideline @relation(fields: [guidelineId], references: [id], onDelete: Cascade)
+
+  @@unique([guidelineId, order])
+  @@index([guidelineId])
+  @@map("guideline_steps")
+}
+
+// GuidelineProgress - User progress on guidelines
+model GuidelineProgress {
+  id              String   @id @default(uuid())
+  guidelineId     String   @unique @map("guideline_id")
+  stepsProgress   Json     @map("steps_progress") @default("{}")
+  currentStepId   String?  @map("current_step_id")
+  startedAt       DateTime @default(now()) @map("started_at")
+  completedAt     DateTime? @map("completed_at")
+
+  guideline       Guideline @relation(fields: [guidelineId], references: [id], onDelete: Cascade)
+
+  @@index([guidelineId])
+  @@map("guideline_progress")
+}
+
+// Template - Content templates
+model Template {
+  id              String   @id @default(uuid())
+  name            String
+  description     String?  @db.Text
+  category        String
+  platform        String?
+  tags            String[]
+  content         Json
+  createdAt       DateTime @default(now()) @map("created_at")
+  updatedAt       DateTime @updatedAt @map("updated_at")
+
+  @@map("templates")
+}
+
+// BrandVoice - Brand voice configurations
+model BrandVoice {
+  id              String   @id @default(uuid())
+  name            String
+  description     String?  @db.Text
+  tone            String[]
+  style           String[]
+  guidelines      String[]
+  examples        Json?
+  createdAt       DateTime @default(now()) @map("created_at")
+  updatedAt       DateTime @updatedAt @map("updated_at")
+
+  @@map("brand_voices")
+}
+
+// Checklist - Platform-specific checklists
+model Checklist {
+  id              String   @id @default(uuid())
+  name            String
+  platform        String
+  category        String
+  items           Json
+  createdAt       DateTime @default(now()) @map("created_at")
+  updatedAt       DateTime @updatedAt @map("updated_at")
+
+  @@map("checklists")
+}
+
+// Settings - User settings
+model Setting {
+  id              String   @id @default("default")
+  theme           String   @default("system")
+  autoSave        Boolean  @default(true) @map("auto_save")
+  notifications   Boolean  @default(true)
+  language        String   @default("vi")
+
+  @@map("settings")
+}

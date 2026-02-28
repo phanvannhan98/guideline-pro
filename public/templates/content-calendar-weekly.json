@@ -1,0 +1,78 @@
+{
+  "id": "content-calendar-weekly",
+  "name": "Weekly Content Calendar Template",
+  "description": "Plan and organize your weekly content across all platforms",
+  "category": "content-calendar",
+  "platform": ["tiktok", "instagram", "youtube", "linkedin", "twitter"],
+  "tags": ["planning", "content-calendar", "organization", "scheduling"],
+  "featured": false,
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Weekly Planning Overview",
+      "type": "text",
+      "content": "A weekly content calendar helps you stay consistent, plan ahead, and maintain a balanced content mix. Use this template to plan one week at a time, adjusting based on performance and trends.",
+      "order": 0
+    },
+    {
+      "id": "monday",
+      "title": "Monday",
+      "type": "checklist",
+      "content": "Platform 1: [Content type] at [Time]\nPlatform 2: [Content type] at [Time]\nTopic/Theme: [Weekly theme or focus]\nHook/Angle: [Main message]\nCTA: [Call to action]\nHashtags: [3-5 hashtags]\nNotes: [Any special considerations]",
+      "order": 1
+    },
+    {
+      "id": "tuesday",
+      "title": "Tuesday",
+      "type": "checklist",
+      "content": "Platform 1: [Content type] at [Time]\nPlatform 2: [Content type] at [Time]\nTopic/Theme: [What you're covering]\nHook/Angle: [Main message]\nCTA: [Call to action]\nHashtags: [3-5 hashtags]\nNotes: [Any special considerations]",
+      "order": 2
+    },
+    {
+      "id": "wednesday",
+      "title": "Wednesday",
+      "type": "checklist",
+      "content": "Platform 1: [Content type] at [Time]\nPlatform 2: [Content type] at [Time]\nTopic/Theme: [What you're covering]\nHook/Angle: [Main message]\nCTA: [Call to action]\nHashtags: [3-5 hashtags]\nNotes: [Any special considerations]",
+      "order": 3
+    },
+    {
+      "id": "thursday",
+      "title": "Thursday",
+      "type": "checklist",
+      "content": "Platform 1: [Content type] at [Time]\nPlatform 2: [Content type] at [Time]\nTopic/Theme: [What you're covering]\nHook/Angle: [Main message]\nCTA: [Call to action]\nHashtags: [3-5 hashtags]\nNotes: [Any special considerations]",
+      "order": 4
+    },
+    {
+      "id": "friday",
+      "title": "Friday",
+      "type": "checklist",
+      "content": "Platform 1: [Content type] at [Time]\nPlatform 2: [Content type] at [Time]\nTopic/Theme: [What you're covering]\nHook/Angle: [Main message]\nCTA: [Call to action]\nHashtags: [3-5 hashtags]\nNotes: [Any special considerations]",
+      "order": 5
+    },
+    {
+      "id": "weekend",
+      "title": "Weekend (Saturday & Sunday)",
+      "type": "checklist",
+      "content": "Saturday: [Content plan or rest day]\nSunday: [Content plan or batch creation day]\nWeekend engagement: [Community interaction plan]\nNext week prep: [Planning and batching tasks]",
+      "order": 6
+    },
+    {
+      "id": "content-mix",
+      "title": "Weekly Content Mix Guidelines",
+      "type": "text",
+      "content": "Aim for a balanced mix: 40% Educational (tips, tutorials, how-tos), 30% Entertaining (trends, humor, relatable), 20% Inspirational (stories, wins, motivation), 10% Promotional (products, services, offers). Adjust percentages based on your goals and audience preferences.",
+      "order": 7
+    },
+    {
+      "id": "weekly-review",
+      "title": "End-of-Week Review",
+      "type": "checklist",
+      "content": "What performed best this week?\nWhat underperformed and why?\nNew trends or topics to explore?\nEngagement highlights and learnings?\nAdjustments for next week's calendar?\nContent to repurpose or expand?\nAudience feedback to incorporate?",
+      "order": 8
+    }
+  ],
+  "metadata": {
+    "version": "1.0",
+    "lastUpdated": "2026-01-27"
+  }
+}

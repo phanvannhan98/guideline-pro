@@ -1,0 +1,528 @@
+{
+  "version": "1.0",
+  "title": "Brand Personality Quiz",
+  "description": "Discover your brand's unique voice through 12 carefully crafted questions",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "How would you describe your brand's primary mission?",
+      "description": "Think about what drives your brand at its core",
+      "order": 1,
+      "answers": [
+        {
+          "id": "q1a1",
+          "text": "To educate and inform our audience",
+          "weights": {
+            "tone": { "professional": 3, "authoritative": 3 },
+            "traits": { "expert": 3, "helpful": 2 },
+            "attributes": { "formalCasual": -15, "informativeEntertaining": -20 }
+          }
+        },
+        {
+          "id": "q1a2",
+          "text": "To entertain and bring joy to people",
+          "weights": {
+            "tone": { "playful": 3, "friendly": 2 },
+            "traits": { "fun": 3, "energetic": 2 },
+            "attributes": { "formalCasual": 20, "seriousPlayful": 25, "informativeEntertaining": 20 }
+          }
+        },
+        {
+          "id": "q1a3",
+          "text": "To solve problems and provide solutions",
+          "weights": {
+            "tone": { "professional": 2, "trustworthy": 3 },
+            "traits": { "helpful": 3, "innovative": 2 },
+            "attributes": { "formalCasual": -10, "informativeEntertaining": -10 }
+          }
+        },
+        {
+          "id": "q1a4",
+          "text": "To inspire and motivate positive change",
+          "weights": {
+            "tone": { "inspiring": 3, "bold": 2 },
+            "traits": { "inspiring": 3, "energetic": 2 },
+            "attributes": { "conservativeBold": 20, "seriousPlayful": 10 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "Who is your primary target audience?",
+      "description": "Consider the demographics and psychographics of your ideal customer",
+      "order": 2,
+      "answers": [
+        {
+          "id": "q2a1",
+          "text": "Young adults (18-30) who love trends and pop culture",
+          "weights": {
+            "tone": { "casual": 3, "playful": 2, "witty": 2 },
+            "traits": { "fun": 2, "relatable": 3, "energetic": 2 },
+            "attributes": { "formalCasual": 25, "seriousPlayful": 20 }
+          }
+        },
+        {
+          "id": "q2a2",
+          "text": "Professionals (30-50) seeking expertise",
+          "weights": {
+            "tone": { "professional": 3, "authoritative": 2, "trustworthy": 2 },
+            "traits": { "expert": 3, "trustworthy": 2, "serious": 2 },
+            "attributes": { "formalCasual": -20, "seriousPlayful": -15, "informativeEntertaining": -10 }
+          }
+        },
+        {
+          "id": "q2a3",
+          "text": "Everyday people looking for relatable content",
+          "weights": {
+            "tone": { "friendly": 3, "casual": 2 },
+            "traits": { "relatable": 3, "helpful": 2, "approachable": 2 },
+            "attributes": { "formalCasual": 15, "conservativeBold": -10 }
+          }
+        },
+        {
+          "id": "q2a4",
+          "text": "Premium customers who value quality and exclusivity",
+          "weights": {
+            "tone": { "professional": 2, "authoritative": 2 },
+            "traits": { "premium": 3, "trustworthy": 2, "expert": 2 },
+            "attributes": { "formalCasual": -25, "conservativeBold": -15 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "question": "If your brand were a person at a party, they would be:",
+      "description": "Imagine your brand's social personality",
+      "order": 3,
+      "answers": [
+        {
+          "id": "q3a1",
+          "text": "The life of the party, making everyone laugh",
+          "weights": {
+            "tone": { "playful": 3, "witty": 3, "bold": 2 },
+            "traits": { "fun": 3, "energetic": 3 },
+            "attributes": { "seriousPlayful": 30, "conservativeBold": 20, "formalCasual": 20 }
+          }
+        },
+        {
+          "id": "q3a2",
+          "text": "The expert everyone turns to for advice",
+          "weights": {
+            "tone": { "authoritative": 3, "professional": 2, "trustworthy": 2 },
+            "traits": { "expert": 3, "trustworthy": 2, "helpful": 2 },
+            "attributes": { "formalCasual": -15, "seriousPlayful": -10 }
+          }
+        },
+        {
+          "id": "q3a3",
+          "text": "The friendly host making sure everyone feels welcome",
+          "weights": {
+            "tone": { "friendly": 3, "casual": 2 },
+            "traits": { "approachable": 3, "helpful": 2, "relatable": 2 },
+            "attributes": { "formalCasual": 10, "seriousPlayful": 5 }
+          }
+        },
+        {
+          "id": "q3a4",
+          "text": "The sophisticated observer with interesting stories",
+          "weights": {
+            "tone": { "professional": 2, "witty": 2 },
+            "traits": { "premium": 2, "innovative": 2 },
+            "attributes": { "formalCasual": -10, "informativeEntertaining": 10 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "question": "When you communicate with your audience, you prefer to:",
+      "description": "Think about your communication style",
+      "order": 4,
+      "answers": [
+        {
+          "id": "q4a1",
+          "text": "Use emojis, GIFs, and casual language",
+          "weights": {
+            "tone": { "casual": 3, "playful": 3, "friendly": 2 },
+            "traits": { "fun": 2, "relatable": 3, "energetic": 2 },
+            "attributes": { "formalCasual": 30, "seriousPlayful": 20 }
+          }
+        },
+        {
+          "id": "q4a2",
+          "text": "Be clear, professional, and straight to the point",
+          "weights": {
+            "tone": { "professional": 3, "authoritative": 2 },
+            "traits": { "serious": 2, "expert": 2, "trustworthy": 2 },
+            "attributes": { "formalCasual": -25, "seriousPlayful": -15, "informativeEntertaining": -10 }
+          }
+        },
+        {
+          "id": "q4a3",
+          "text": "Tell stories and share personal experiences",
+          "weights": {
+            "tone": { "friendly": 3, "inspiring": 2 },
+            "traits": { "relatable": 3, "approachable": 2 },
+            "attributes": { "formalCasual": 15, "informativeEntertaining": 15 }
+          }
+        },
+        {
+          "id": "q4a4",
+          "text": "Use clever wordplay and sophisticated humor",
+          "weights": {
+            "tone": { "witty": 3, "bold": 2 },
+            "traits": { "innovative": 2, "fun": 2 },
+            "attributes": { "formalCasual": 5, "seriousPlayful": 10, "informativeEntertaining": 10 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "question": "What's most important in your content?",
+      "order": 5,
+      "answers": [
+        {
+          "id": "q5a1",
+          "text": "Accuracy and detailed information",
+          "weights": {
+            "tone": { "professional": 2, "authoritative": 3 },
+            "traits": { "expert": 3, "trustworthy": 2 },
+            "attributes": { "formalCasual": -10, "informativeEntertaining": -20 }
+          }
+        },
+        {
+          "id": "q5a2",
+          "text": "Entertainment value and engagement",
+          "weights": {
+            "tone": { "playful": 3, "witty": 2 },
+            "traits": { "fun": 3, "energetic": 2 },
+            "attributes": { "seriousPlayful": 20, "informativeEntertaining": 25 }
+          }
+        },
+        {
+          "id": "q5a3",
+          "text": "Practical tips and actionable advice",
+          "weights": {
+            "tone": { "professional": 2, "friendly": 2 },
+            "traits": { "helpful": 3, "expert": 2 },
+            "attributes": { "informativeEntertaining": -10 }
+          }
+        },
+        {
+          "id": "q5a4",
+          "text": "Inspiration and motivation",
+          "weights": {
+            "tone": { "inspiring": 3, "bold": 2 },
+            "traits": { "inspiring": 3, "energetic": 2 },
+            "attributes": { "seriousPlayful": 10, "conservativeBold": 15 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "question": "How do you want people to feel after interacting with your brand?",
+      "order": 6,
+      "answers": [
+        {
+          "id": "q6a1",
+          "text": "Informed and knowledgeable",
+          "weights": {
+            "tone": { "authoritative": 3, "professional": 2 },
+            "traits": { "expert": 3, "helpful": 2 },
+            "attributes": { "informativeEntertaining": -15 }
+          }
+        },
+        {
+          "id": "q6a2",
+          "text": "Happy and entertained",
+          "weights": {
+            "tone": { "playful": 3, "friendly": 2 },
+            "traits": { "fun": 3, "energetic": 2 },
+            "attributes": { "seriousPlayful": 25, "informativeEntertaining": 20 }
+          }
+        },
+        {
+          "id": "q6a3",
+          "text": "Motivated and empowered",
+          "weights": {
+            "tone": { "inspiring": 3, "bold": 2 },
+            "traits": { "inspiring": 3 },
+            "attributes": { "conservativeBold": 20, "seriousPlayful": 10 }
+          }
+        },
+        {
+          "id": "q6a4",
+          "text": "Confident and reassured",
+          "weights": {
+            "tone": { "trustworthy": 3, "professional": 2 },
+            "traits": { "trustworthy": 3, "expert": 2 },
+            "attributes": { "formalCasual": -10, "conservativeBold": -10 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "question": "Your brand's sense of humor is:",
+      "order": 7,
+      "answers": [
+        {
+          "id": "q7a1",
+          "text": "Witty and clever, with subtle jokes",
+          "weights": {
+            "tone": { "witty": 3, "professional": 1 },
+            "traits": { "innovative": 2, "fun": 2 },
+            "attributes": { "seriousPlayful": 15, "formalCasual": 5 }
+          }
+        },
+        {
+          "id": "q7a2",
+          "text": "Bold and irreverent, pushing boundaries",
+          "weights": {
+            "tone": { "bold": 3, "playful": 2 },
+            "traits": { "fun": 2, "energetic": 2 },
+            "attributes": { "conservativeBold": 30, "seriousPlayful": 20, "formalCasual": 20 }
+          }
+        },
+        {
+          "id": "q7a3",
+          "text": "Light and friendly, never offensive",
+          "weights": {
+            "tone": { "friendly": 3, "playful": 2 },
+            "traits": { "relatable": 2, "approachable": 2 },
+            "attributes": { "seriousPlayful": 10, "formalCasual": 10 }
+          }
+        },
+        {
+          "id": "q7a4",
+          "text": "We keep it professional, humor isn't our thing",
+          "weights": {
+            "tone": { "professional": 3, "authoritative": 2 },
+            "traits": { "serious": 3, "expert": 2 },
+            "attributes": { "formalCasual": -20, "seriousPlayful": -25, "conservativeBold": -15 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "question": "When addressing mistakes or issues, your brand:",
+      "order": 8,
+      "answers": [
+        {
+          "id": "q8a1",
+          "text": "Takes full responsibility with a sincere, professional tone",
+          "weights": {
+            "tone": { "professional": 3, "trustworthy": 3 },
+            "traits": { "trustworthy": 3, "serious": 2 },
+            "attributes": { "formalCasual": -15, "seriousPlayful": -10 }
+          }
+        },
+        {
+          "id": "q8a2",
+          "text": "Acknowledges it with transparency and a human touch",
+          "weights": {
+            "tone": { "friendly": 3, "trustworthy": 2 },
+            "traits": { "relatable": 3, "trustworthy": 2, "approachable": 2 },
+            "attributes": { "formalCasual": 10 }
+          }
+        },
+        {
+          "id": "q8a3",
+          "text": "Addresses it with empathy and focuses on the solution",
+          "weights": {
+            "tone": { "friendly": 2, "professional": 2 },
+            "traits": { "helpful": 3, "trustworthy": 2 },
+            "attributes": { "informativeEntertaining": -5 }
+          }
+        },
+        {
+          "id": "q8a4",
+          "text": "Uses light humor to defuse tension while still being accountable",
+          "weights": {
+            "tone": { "witty": 2, "friendly": 2 },
+            "traits": { "relatable": 2, "approachable": 2 },
+            "attributes": { "seriousPlayful": 15, "formalCasual": 10 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "question": "Which brand voice example resonates most with you?",
+      "order": 9,
+      "answers": [
+        {
+          "id": "q9a1",
+          "text": "\"We've revolutionized the industry with cutting-edge innovation.\"",
+          "weights": {
+            "tone": { "bold": 3, "authoritative": 2, "innovative": 2 },
+            "traits": { "innovative": 3, "expert": 2 },
+            "attributes": { "conservativeBold": 25, "formalCasual": -10 }
+          }
+        },
+        {
+          "id": "q9a2",
+          "text": "\"Hey friend! We're so excited to share this with you 🎉\"",
+          "weights": {
+            "tone": { "friendly": 3, "playful": 2, "casual": 3 },
+            "traits": { "relatable": 3, "fun": 2, "approachable": 2 },
+            "attributes": { "formalCasual": 30, "seriousPlayful": 20 }
+          }
+        },
+        {
+          "id": "q9a3",
+          "text": "\"Here's what you need to know to succeed in this area.\"",
+          "weights": {
+            "tone": { "professional": 3, "authoritative": 2 },
+            "traits": { "expert": 3, "helpful": 2 },
+            "attributes": { "formalCasual": -10, "informativeEntertaining": -15 }
+          }
+        },
+        {
+          "id": "q9a4",
+          "text": "\"Ready to level up? Let's make it happen together!\"",
+          "weights": {
+            "tone": { "inspiring": 3, "friendly": 2, "bold": 2 },
+            "traits": { "inspiring": 3, "energetic": 2 },
+            "attributes": { "conservativeBold": 15, "seriousPlayful": 10, "formalCasual": 15 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "question": "Your industry/niche is typically known for being:",
+      "order": 10,
+      "answers": [
+        {
+          "id": "q10a1",
+          "text": "Very formal and traditional",
+          "weights": {
+            "tone": { "professional": 2, "authoritative": 2 },
+            "traits": { "serious": 2, "trustworthy": 2 },
+            "attributes": { "formalCasual": -10, "conservativeBold": -10 }
+          }
+        },
+        {
+          "id": "q10a2",
+          "text": "Creative and expressive",
+          "weights": {
+            "tone": { "playful": 2, "bold": 2, "innovative": 2 },
+            "traits": { "innovative": 2, "fun": 2, "energetic": 2 },
+            "attributes": { "conservativeBold": 15, "seriousPlayful": 15, "formalCasual": 10 }
+          }
+        },
+        {
+          "id": "q10a3",
+          "text": "Technical and data-driven",
+          "weights": {
+            "tone": { "professional": 2, "authoritative": 2 },
+            "traits": { "expert": 3, "serious": 2 },
+            "attributes": { "formalCasual": -15, "informativeEntertaining": -15 }
+          }
+        },
+        {
+          "id": "q10a4",
+          "text": "Trendy and fast-paced",
+          "weights": {
+            "tone": { "bold": 2, "casual": 2 },
+            "traits": { "energetic": 3, "innovative": 2 },
+            "attributes": { "formalCasual": 15, "conservativeBold": 15 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "question": "How do you want to differentiate from competitors?",
+      "order": 11,
+      "answers": [
+        {
+          "id": "q11a1",
+          "text": "By being more approachable and human",
+          "weights": {
+            "tone": { "friendly": 3, "casual": 2 },
+            "traits": { "relatable": 3, "approachable": 3 },
+            "attributes": { "formalCasual": 20, "conservativeBold": 10 }
+          }
+        },
+        {
+          "id": "q11a2",
+          "text": "By demonstrating superior expertise",
+          "weights": {
+            "tone": { "authoritative": 3, "professional": 2 },
+            "traits": { "expert": 3, "trustworthy": 2 },
+            "attributes": { "formalCasual": -15, "conservativeBold": -10 }
+          }
+        },
+        {
+          "id": "q11a3",
+          "text": "By being bolder and more daring",
+          "weights": {
+            "tone": { "bold": 3, "innovative": 2 },
+            "traits": { "innovative": 3, "energetic": 2 },
+            "attributes": { "conservativeBold": 30, "seriousPlayful": 15 }
+          }
+        },
+        {
+          "id": "q11a4",
+          "text": "By being more fun and entertaining",
+          "weights": {
+            "tone": { "playful": 3, "witty": 2 },
+            "traits": { "fun": 3, "energetic": 2 },
+            "attributes": { "seriousPlayful": 25, "informativeEntertaining": 20, "formalCasual": 15 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "question": "Complete this sentence: Our brand is NOT...",
+      "description": "Help us understand what you want to avoid",
+      "order": 12,
+      "answers": [
+        {
+          "id": "q12a1",
+          "text": "Boring or overly serious",
+          "weights": {
+            "tone": { "playful": 2, "friendly": 2, "witty": 2 },
+            "traits": { "fun": 2, "energetic": 2 },
+            "attributes": { "seriousPlayful": 20, "formalCasual": 15 }
+          }
+        },
+        {
+          "id": "q12a2",
+          "text": "Unprofessional or casual",
+          "weights": {
+            "tone": { "professional": 3, "authoritative": 2 },
+            "traits": { "serious": 2, "expert": 2, "trustworthy": 2 },
+            "attributes": { "formalCasual": -25, "seriousPlayful": -15 }
+          }
+        },
+        {
+          "id": "q12a3",
+          "text": "Safe or conventional",
+          "weights": {
+            "tone": { "bold": 3, "innovative": 2 },
+            "traits": { "innovative": 3, "energetic": 2 },
+            "attributes": { "conservativeBold": 30 }
+          }
+        },
+        {
+          "id": "q12a4",
+          "text": "Overly promotional or salesy",
+          "weights": {
+            "tone": { "friendly": 2, "trustworthy": 2 },
+            "traits": { "relatable": 2, "helpful": 2, "approachable": 2 },
+            "attributes": { "formalCasual": 10 }
+          }
+        }
+      ]
+    }
+  ]
+}

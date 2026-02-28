@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find:*)",
+      "Bash(npm install @radix-ui/react-radio-group)",
+      "Bash(npm install @radix-ui/react-separator)",
+      "Bash(npm install @radix-ui/react-slider)",
+      "Bash(docker-compose down:*)",
+      "Bash(docker compose down:*)",
+      "Bash(docker compose build:*)",
+      "Bash(npm install @radix-ui/react-progress)",
+      "Bash(docker compose up:*)",
+      "Bash(docker compose ps:*)",
+      "Bash(docker compose logs:*)",
+      "Bash(curl:*)",
+      "Bash(npm install @radix-ui/react-checkbox)"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "checklist-youtube-shorts",
+  "name": "YouTube Shorts Checklist",
+  "description": "Maximize your YouTube Shorts performance and drive subscribers",
+  "platform": "youtube",
+  "contentType": "video",
+  "tags": ["youtube", "shorts", "video"],
+  "isBuiltIn": true,
+  "categories": [
+    {"id": "cat-prep", "name": "Preparation", "type": "pre-post", "order": 1},
+    {"id": "cat-content", "name": "Content", "type": "quality", "order": 2},
+    {"id": "cat-seo", "name": "SEO & Discovery", "type": "seo", "order": 3},
+    {"id": "cat-post", "name": "Post-Publishing", "type": "post-publishing", "order": 4}
+  ],
+  "items": [
+    {"id": "1", "categoryId": "cat-prep", "text": "Hook planned for first 2 seconds", "description": "You have 2 seconds to grab attention on Shorts", "order": 1, "required": true},
+    {"id": "2", "categoryId": "cat-prep", "text": "End screen CTA planned", "description": "Tell viewers what to do next (subscribe, watch long-form)", "order": 2, "required": false},
+    {"id": "3", "categoryId": "cat-content", "text": "Vertical format 9:16 (1080x1920)", "order": 3, "required": true},
+    {"id": "4", "categoryId": "cat-content", "text": "Video is under 60 seconds", "description": "Maximum length for YouTube Shorts", "order": 4, "required": true},
+    {"id": "5", "categoryId": "cat-content", "text": "Clear audio quality", "order": 5, "required": true},
+    {"id": "6", "categoryId": "cat-content", "text": "Text overlays for key points", "order": 6, "required": false},
+    {"id": "7", "categoryId": "cat-content", "text": "High energy pacing maintained", "order": 7, "required": false},
+    {"id": "8", "categoryId": "cat-content", "text": "First frame is eye-catching", "description": "Acts as thumbnail for Shorts", "order": 8, "required": true},
+    {"id": "9", "categoryId": "cat-seo", "text": "#Shorts in title or description", "description": "Helps YouTube identify it as a Short", "order": 9, "required": true},
+    {"id": "10", "categoryId": "cat-seo", "text": "Keyword-rich title (under 60 chars)", "order": 10, "required": true},
+    {"id": "11", "categoryId": "cat-seo", "text": "Description includes keywords", "order": 11, "required": false},
+    {"id": "12", "categoryId": "cat-seo", "text": "3-5 relevant tags added", "order": 12, "required": false},
+    {"id": "13", "categoryId": "cat-seo", "text": "Category selected", "order": 13, "required": false},
+    {"id": "14", "categoryId": "cat-post", "text": "Pinned comment with CTA or context", "order": 14, "required": false},
+    {"id": "15", "categoryId": "cat-post", "text": "Link to related long-form video (if applicable)", "order": 15, "required": false},
+    {"id": "16", "categoryId": "cat-post", "text": "Responded to comments within 24 hours", "order": 16, "required": false},
+    {"id": "17", "categoryId": "cat-post", "text": "Checked YouTube Analytics after 48 hours", "order": 17, "required": false}
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "hashtag-strategy-guide",
+  "name": "Hashtag Strategy Guide",
+  "description": "Maximize reach and discoverability with a strategic approach to hashtags across all platforms.",
+  "category": "strategy",
+  "platform": ["instagram", "tiktok", "twitter", "linkedin"],
+  "isPremium": false,
+  "popularity": 189,
+  "tags": ["hashtags", "reach", "discovery", "seo"],
+  "variables": [
+    {
+      "key": "niche",
+      "label": "Your Niche",
+      "defaultValue": "content creation"
+    }
+  ],
+  "content": {
+    "sections": [
+      {
+        "id": "intro",
+        "type": "text",
+        "title": "Hashtag Strategy Fundamentals",
+        "content": "Hashtags are discovery tools that help the right audience find your content. This guide covers strategic hashtag use for {{niche}} across major platforms.",
+        "order": 0
+      },
+      {
+        "id": "hashtag-types",
+        "type": "text",
+        "title": "3 Types of Hashtags",
+        "content": "**1. Broad/High-Volume (1M+ posts)**\n- Purpose: Maximum reach, trend participation\n- Examples: #ContentCreator #Marketing #Entrepreneur\n- Use: 1-2 per post\n- Pro: Huge potential reach\n- Con: Very competitive\n\n**2. Medium/Niche (100K-1M posts)**\n- Purpose: Targeted reach to your specific audience\n- Examples: #ContentStrategy #TikTokTips #CreatorEconomy\n- Use: 2-3 per post (your sweet spot)\n- Pro: Balance of reach + relevance\n- Con: Requires research\n\n**3. Small/Micro (Under 100K posts)**\n- Purpose: Highly engaged niche communities\n- Examples: #TechContentCreator #SoloCreatorLife\n- Use: 2-3 per post\n- Pro: Higher engagement rate, less competition\n- Con: Smaller potential reach",
+        "order": 1
+      },
+      {
+        "id": "platform-specific",
+        "type": "list",
+        "title": "Platform-Specific Guidelines",
+        "content": "**Instagram:**\n- Optimal: 3-5 hashtags (max 30)\n- Place in caption or first comment\n- Mix broad + niche + branded\n- Update quarterly\n\n**TikTok:**\n- Optimal: 3-5 hashtags\n- Include in caption (no separate section)\n- Use trending + niche\n- Check \"Discover\" daily for trends\n\n**Twitter/X:**\n- Optimal: 1-2 hashtags\n- Place naturally in tweet\n- Use trending hashtags when relevant\n\n**LinkedIn:**\n- Optimal: 3-5 hashtags\n- Place at end of post\n- Use professional/industry tags\n- Follow relevant hashtags",
+        "order": 2
+      },
+      {
+        "id": "hashtag-formula",
+        "type": "text",
+        "title": "The 5-Hashtag Formula",
+        "content": "For each post, use:\n\n1️⃣ **1 Branded hashtag:** #YourBrandName or #YourCampaign\n2️⃣ **1 Broad hashtag:** High volume, describes general topic\n3️⃣ **2 Niche hashtags:** Medium volume, specific to content\n4️⃣ **1 Micro hashtag:** Low volume, hyper-targeted\n\n**Example for a TikTok growth tip:**\n#CreatorHub (branded)\n#ContentCreator (broad - 2M+)\n#TikTokGrowth (niche - 500K)\n#TikTokStrategy (niche - 200K)\n#ContentCreator2026 (micro - 10K)",
+        "order": 3
+      },
+      {
+        "id": "research-process",
+        "type": "checklist",
+        "title": "Hashtag Research Checklist",
+        "content": "**Weekly Research:**\n- [ ] Check platform's trending/discover page\n- [ ] Analyze competitors' hashtags\n- [ ] Look at top posts in your niche\n- [ ] Note which hashtags appear repeatedly\n- [ ] Test 2-3 new hashtags\n\n**Tools to Use:**\n- [ ] Platform's native search\n- [ ] Hashtag analytics tools\n- [ ] Competitor analysis\n- [ ] Google Trends for topics\n\n**Create Your List:**\n- [ ] 5-10 branded hashtags\n- [ ] 10-15 broad hashtags\n- [ ] 15-20 niche hashtags\n- [ ] 10-15 micro hashtags\n- [ ] Save in notes/doc for easy access",
+        "order": 4
+      },
+      {
+        "id": "dos-donts",
+        "type": "dos-donts",
+        "title": "Hashtag Do's & Don'ts",
+        "content": "**DO:**\n- Research before using new hashtags\n- Mix popular and niche hashtags\n- Create a branded hashtag\n- Update your hashtag sets monthly\n- Check what hashtags mean\n- Capitalize for readability (#ContentCreator vs #contentcreator)\n\n**DON'T:**\n- Use irrelevant hashtags for reach\n- Spam with 30 hashtags\n- Use the same hashtags on every post\n- Use banned or flagged hashtags\n- Make up random hashtags\n- Use spaces (# Content Creator = doesn't work)",
+        "order": 5
+      },
+      {
+        "id": "hashtag-sets",
+        "type": "text",
+        "title": "Create Hashtag Sets",
+        "content": "Organize hashtags into themed sets for easy use:\n\n**Set 1: Educational Content**\n#[Your list]\n\n**Set 2: Behind-the-Scenes**\n#[Your list]\n\n**Set 3: Tips & Tricks**\n#[Your list]\n\n**Set 4: Motivational**\n#[Your list]\n\n**Set 5: Trending/Timely**\n#[Your list]\n\nSave these in your phone's notes or a doc for quick copy-paste.",
+        "order": 6
+      },
+      {
+        "id": "tracking-performance",
+        "type": "text",
+        "title": "Track Hashtag Performance",
+        "content": "**Monitor These Metrics:**\n- Reach from hashtags (check Insights)\n- Which hashtags bring engagement\n- Which hashtags bring followers\n- Hashtag saturation (avoid oversaturated ones)\n\n**Monthly Review:**\n1. Open Instagram/TikTok Insights\n2. Check \"Reached from hashtags\"\n3. Note top-performing hashtags\n4. Remove underperforming hashtags\n5. Research new replacements\n6. Update your hashtag sets\n\n**Keep What Works:**\nIf a hashtag consistently drives 10%+ of your reach, keep using it!",
+        "order": 7
+      },
+      {
+        "id": "banned-hashtags",
+        "type": "text",
+        "title": "Avoid Banned & Flagged Hashtags",
+        "content": "⚠️ **Warning:** Using banned hashtags can shadowban your account!\n\n**How to check:**\n1. Search the hashtag on the platform\n2. If no \"recent\" posts show up = likely banned\n3. If top posts are spam/inappropriate = avoid\n\n**Common Banned Categories:**\n- Anything suggestive/inappropriate\n- Get-rich-quick schemes (#makemoneyfast)\n- Generic spam tags (#like4like, #followme)\n- Some trending tags get temporarily banned\n\n**Solution:**\nBefore using a new hashtag, ALWAYS search it first to verify it's active and appropriate.",
+        "order": 8
+      }
+    ]
+  },
+  "metadata": {
+    "author": "Content Creator Hub",
+    "version": "1.0",
+    "lastUpdated": "2026-01-27"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "id": "cliproxyapi-vps",
+  "title": "Cài CLIProxyAPI trên VPS",
+  "description": "Hướng dẫn từng bước cài đặt CLIProxyAPI bằng Docker trên VPS Ubuntu và đăng nhập Antigravity",
+  "category": "tech",
+  "estimated_time": "10 phút",
+  "tags": ["docker", "vps", "api", "proxy", "ubuntu"],
+  "steps": [
+    {
+      "id": "step_1",
+      "title": "Chuẩn bị VPS",
+      "goal": "Có VPS Ubuntu và truy cập được SSH",
+      "content": "Đảm bảo bạn đã có VPS chạy Ubuntu 20.04+ và có thể SSH vào server. Kiểm tra kết nối bằng lệnh ssh.",
+      "code": "ssh root@your-server-ip",
+      "common_mistake": "Quên mở port 22 (SSH) trong firewall của VPS provider",
+      "duration_frames": 90,
+      "order": 0
+    },
+    {
+      "id": "step_2",
+      "title": "Cập nhật hệ thống",
+      "goal": "Hệ thống được cập nhật mới nhất",
+      "content": "Cập nhật danh sách packages và upgrade các gói hiện có để đảm bảo tương thích.",
+      "code": "apt update && apt upgrade -y",
+      "common_mistake": "Không chạy apt update trước khi cài đặt packages mới",
+      "duration_frames": 120,
+      "order": 1
+    },
+    {
+      "id": "step_3",
+      "title": "Cài Docker",
+      "goal": "Docker daemon đang chạy",
+      "content": "Cài đặt Docker từ repository chính thức của Ubuntu. Docker sẽ được cấu hình tự động khởi động cùng hệ thống.",
+      "code": "apt install docker.io -y && systemctl enable docker && systemctl start docker",
+      "common_mistake": "Quên start Docker service sau khi cài đặt",
+      "duration_frames": 150,
+      "order": 2
+    },
+    {
+      "id": "step_4",
+      "title": "Kiểm tra Docker",
+      "goal": "Xác nhận Docker hoạt động bình thường",
+      "content": "Chạy container hello-world để kiểm tra Docker đã được cài đặt đúng cách.",
+      "code": "docker run hello-world",
+      "common_mistake": "Không có quyền root hoặc không thêm user vào group docker",
+      "duration_frames": 90,
+      "order": 3
+    },
+    {
+      "id": "step_5",
+      "title": "Pull CLIProxyAPI image",
+      "goal": "Image CLIProxyAPI đã có trên máy",
+      "content": "Tải Docker image của CLIProxyAPI từ Docker Hub. Quá trình này có thể mất vài phút tùy vào tốc độ mạng.",
+      "code": "docker pull cliproxyapi/server:latest",
+      "common_mistake": "Sai tên image hoặc không có kết nối internet",
+      "duration_frames": 120,
+      "order": 4
+    },
+    {
+      "id": "step_6",
+      "title": "Tạo thư mục config",
+      "goal": "Có thư mục lưu trữ cấu hình",
+      "content": "Tạo thư mục để lưu trữ file cấu hình và dữ liệu của CLIProxyAPI.",
+      "code": "mkdir -p /opt/cliproxyapi/data",
+      "common_mistake": null,
+      "duration_frames": 60,
+      "order": 5
+    },
+    {
+      "id": "step_7",
+      "title": "Chạy container",
+      "goal": "CLIProxyAPI container đang chạy",
+      "content": "Khởi động container với các port và volume mount cần thiết. Container sẽ tự động restart khi server reboot.",
+      "code": "docker run -d --name cliproxyapi --restart=always -p 8080:8080 -v /opt/cliproxyapi/data:/app/data cliproxyapi/server:latest",
+      "common_mistake": "Port 8080 đã được sử dụng bởi service khác",
+      "duration_frames": 120,
+      "order": 6
+    },
+    {
+      "id": "step_8",
+      "title": "Kiểm tra container",
+      "goal": "Xác nhận container đang chạy",
+      "content": "Kiểm tra trạng thái container và xem logs để đảm bảo không có lỗi.",
+      "code": "docker ps && docker logs cliproxyapi",
+      "common_mistake": "Container bị crash do thiếu biến môi trường bắt buộc",
+      "duration_frames": 90,
+      "order": 7
+    },
+    {
+      "id": "step_9",
+      "title": "Mở port firewall",
+      "goal": "Port 8080 có thể truy cập từ bên ngoài",
+      "content": "Mở port 8080 trong firewall để có thể truy cập API từ internet.",
+      "code": "ufw allow 8080/tcp && ufw reload",
+      "common_mistake": "Quên enable ufw hoặc không mở port trong cloud provider firewall",
+      "duration_frames": 90,
+      "order": 8
+    },
+    {
+      "id": "step_10",
+      "title": "Đăng nhập Antigravity",
+      "goal": "Đã đăng nhập và có API key",
+      "content": "Truy cập web interface tại http://your-server-ip:8080 và đăng nhập bằng tài khoản Antigravity để lấy API key.",
+      "code": null,
+      "common_mistake": "Sử dụng HTTP thay vì HTTPS trong môi trường production",
+      "duration_frames": 120,
+      "order": 9
+    }
+  ],
+  "metadata": {
+    "isFavorite": false,
+    "viewCount": 0,
+    "hasVideo": true,
+    "videoUrl": null
+  }
+}

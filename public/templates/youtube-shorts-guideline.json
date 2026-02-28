@@ -1,0 +1,78 @@
+{
+  "id": "youtube-shorts-guideline",
+  "name": "YouTube Shorts Guideline",
+  "description": "Create viral YouTube Shorts that grow your channel and audience",
+  "category": "platform-guide",
+  "platform": ["youtube"],
+  "tags": ["youtube", "shorts", "video", "growth"],
+  "featured": true,
+  "sections": [
+    {
+      "id": "intro",
+      "title": "YouTube Shorts Overview",
+      "type": "text",
+      "content": "YouTube Shorts are vertical videos under 60 seconds that appear in the Shorts feed. They're a powerful way to grow your subscriber base and drive traffic to your long-form content.",
+      "order": 0
+    },
+    {
+      "id": "specs",
+      "title": "Shorts Specifications",
+      "type": "list",
+      "content": "Aspect Ratio: 9:16 (vertical)\nResolution: 1080x1920 pixels recommended\nDuration: Up to 60 seconds\nFile Format: MP4, MOV, AVI, FLV, WMV\nTitle: Include #Shorts in title or description\nThumbnail: Auto-generated from video frame",
+      "order": 1
+    },
+    {
+      "id": "hooks",
+      "title": "Effective Hooks",
+      "type": "text",
+      "content": "You have 2 seconds to hook viewers on Shorts. Proven hooks: Start mid-action, Bold text statement, Question that creates curiosity, Here's why or Here's how opening, Countdown or numbered list, Before and after showcase, Unexpected or controversial statement. Make the payoff worth the watch time.",
+      "order": 2
+    },
+    {
+      "id": "content-ideas",
+      "title": "High-Performing Content Types",
+      "type": "list",
+      "content": "Quick tips and hacks (how-to format)\nFun facts or Did you know content\nBefore and after transformations\nQuick tutorials (one specific thing)\nBehind-the-scenes clips\nTeasers for long-form videos\nTrending challenges with your twist\nQuick storytelling (mini-stories)\nProduct demos or unboxings\nReactions or commentary",
+      "order": 3
+    },
+    {
+      "id": "optimization",
+      "title": "Optimization Tips",
+      "type": "checklist",
+      "content": "Add #Shorts to title or description\nUse keyword-rich titles for discovery\nAdd relevant tags (3-5 tags)\nCreate eye-catching first frame\nUse text overlays for clarity\nAdd background music or trending sounds\nInclude clear CTA (Like, Subscribe, Comment)\nKeep pacing fast with quick cuts\nEnd with a hook for next Short or long video\nPost consistently (daily if possible)",
+      "order": 4
+    },
+    {
+      "id": "title-formula",
+      "title": "Title Formula",
+      "type": "example",
+      "content": "Number + Benefit + Keyword + #Shorts. Example: 3 Editing Tricks That Changed My Videos #Shorts. Keep titles under 60 characters for mobile display.",
+      "order": 5
+    },
+    {
+      "id": "best-times",
+      "title": "Best Posting Times",
+      "type": "text",
+      "content": "YouTube Shorts work 24/7 but peak times help initial traction: Weekdays: 3-6 PM, 9-11 PM (your timezone). Weekends: 11 AM - 1 PM, 7-10 PM. Check your YouTube Analytics under Audience tab for when YOUR subscribers are online.",
+      "order": 6
+    },
+    {
+      "id": "dos-donts",
+      "title": "Do's and Don'ts",
+      "type": "dos-donts",
+      "content": "DO: Film vertically in high resolution\nDO: Add captions and text overlays\nDO: Include #Shorts in title or description\nDO: Link to related long-form videos\nDO: Respond to comments to boost engagement\nDO: Create series or themed content\nDON'T: Use copyrighted music without permission\nDON'T: Mislead with clickbait titles\nDON'T: Film horizontally or with black bars\nDON'T: Forget to add a call-to-action\nDON'T: Repost with watermarks from other platforms",
+      "order": 7
+    },
+    {
+      "id": "growth-strategy",
+      "title": "Using Shorts for Channel Growth",
+      "type": "text",
+      "content": "Shorts can funnel viewers to long-form content: End Shorts with Watch my full video on this, Create Shorts from highlights of long videos, Use Shorts to tease upcoming long videos, Pin comment with link to related content, Add relevant videos to end screen, Build series that requires watching more. Track which Shorts drive the most subscribers and create more similar content.",
+      "order": 8
+    }
+  ],
+  "metadata": {
+    "version": "1.0",
+    "lastUpdated": "2026-01-27"
+  }
+}

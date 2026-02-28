@@ -1,0 +1,33 @@
+{
+  "id": "checklist-instagram-reel",
+  "name": "Instagram Reel Checklist",
+  "description": "Optimize your Instagram Reels for maximum reach and engagement",
+  "platform": "instagram",
+  "contentType": "video",
+  "tags": ["instagram", "reels", "video"],
+  "isBuiltIn": true,
+  "categories": [
+    {"id": "cat-prep", "name": "Preparation", "type": "pre-post", "order": 1},
+    {"id": "cat-content", "name": "Content", "type": "quality", "order": 2},
+    {"id": "cat-optimize", "name": "Optimization", "type": "seo", "order": 3},
+    {"id": "cat-post", "name": "After Posting", "type": "post-publishing", "order": 4}
+  ],
+  "items": [
+    {"id": "1", "categoryId": "cat-prep", "text": "Trending audio saved from Reels tab", "order": 1, "required": false},
+    {"id": "2", "categoryId": "cat-prep", "text": "Hook planned for first 1-2 seconds", "order": 2, "required": true},
+    {"id": "3", "categoryId": "cat-content", "text": "Filmed in 9:16 vertical format", "order": 3, "required": true},
+    {"id": "4", "categoryId": "cat-content", "text": "Video is 15-60 seconds long", "order": 4, "required": true},
+    {"id": "5", "categoryId": "cat-content", "text": "High resolution (1080x1920 minimum)", "order": 5, "required": true},
+    {"id": "6", "categoryId": "cat-content", "text": "Text overlays for key points", "description": "Most users watch without sound", "order": 6, "required": true},
+    {"id": "7", "categoryId": "cat-content", "text": "Captions/subtitles added", "order": 7, "required": false},
+    {"id": "8", "categoryId": "cat-content", "text": "Fast pacing with cuts every 2-3 seconds", "order": 8, "required": false},
+    {"id": "9", "categoryId": "cat-optimize", "text": "Custom cover image uploaded", "description": "Maintains grid aesthetic", "order": 9, "required": false},
+    {"id": "10", "categoryId": "cat-optimize", "text": "Engaging caption with hook and CTA", "order": 10, "required": true},
+    {"id": "11", "categoryId": "cat-optimize", "text": "3-5 relevant hashtags in caption", "order": 11, "required": true},
+    {"id": "12", "categoryId": "cat-optimize", "text": "Location tagged (if relevant)", "order": 12, "required": false},
+    {"id": "13", "categoryId": "cat-optimize", "text": "Posted at peak audience time", "order": 13, "required": false},
+    {"id": "14", "categoryId": "cat-post", "text": "Shared to Instagram Stories", "order": 14, "required": false},
+    {"id": "15", "categoryId": "cat-post", "text": "Responded to comments within 2 hours", "order": 15, "required": false},
+    {"id": "16", "categoryId": "cat-post", "text": "Checked Insights after 24 hours", "order": 16, "required": false}
+  ]
+}
